@@ -15,9 +15,22 @@ import './App.css';
 
 const STORE_API_URL = '/wp-json/wc/store/v1/products';
 
+const CATEGORY_MAP = {
+  'all': null,
+  'hoodies': 20,
+  'sneakers': 19,
+  'sportswear': 21,
+  'jackets': 29,
+  'bags': 31,
+  'caps': 27,
+};
+
 export default function App() {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [loadingMore, setLoadingMore] = useState(false);
+  const [page, setPage] = useState(1);
+  const [hasMore, setHasMore] = useState(true);
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedProduct, setSelectedProduct] = useState(null);
@@ -28,45 +41,77 @@ export default function App() {
   const [toast, setToast] = useState('');
 
   // Fetch live products from WooCommerce Store API
-  useEffect(() => {
-    async function fetchCatalog() {
-      try {
+  async function fetchCatalog(pageToFetch = 1, cat = selectedCategory, isReset = false) {
+    try {
+      if (isReset) {
         setLoading(true);
-        const res = await fetch(`${STORE_API_URL}?per_page=50`);
-        if (res.ok) {
-          const data = await res.json();
-          const formatted = data.map(p => {
-            const sizeAttr = p.attributes?.find(a => a.name.toLowerCase().includes('taille') || a.name.toLowerCase().includes('size'));
-            const sizes = sizeAttr?.terms?.map(t => t.name) || ['S', 'M', 'L', 'XL'];
-            const rawPrice = p.prices?.price ? (parseInt(p.prices.price) / 100).toFixed(2) : '790.00';
-            const cleanTitle = p.name.replace(/&#8211;/g, '-').replace(/&#8217;/g, "'").replace(/\&amp;/g, '&');
-            
-            return {
-              id: p.id,
-              name: cleanTitle,
-              sku: p.sku || `PROD-${p.id}`,
-              price: rawPrice,
-              images: p.images?.map(img => img.src) || [],
-              categories: p.categories?.map(c => c.name.toLowerCase()) || [],
-              sizes: sizes,
-              inStock: p.is_in_stock ?? true,
-              permalink: p.permalink
-            };
-          });
+      } else {
+        setLoadingMore(true);
+      }
+
+      const categoryId = CATEGORY_MAP[cat];
+      let url = `${STORE_API_URL}?per_page=60&page=${pageToFetch}`;
+      if (categoryId) {
+        url += `&category=${categoryId}`;
+      }
+
+      const res = await fetch(url);
+      if (res.ok) {
+        const data = await res.json();
+        const formatted = data.map(p => {
+          const sizeAttr = p.attributes?.find(a => a.name.toLowerCase().includes('taille') || a.name.toLowerCase().includes('size'));
+          const sizes = sizeAttr?.terms?.map(t => t.name) || ['S', 'M', 'L', 'XL'];
+          const rawPrice = p.prices?.price ? (parseInt(p.prices.price) / 100).toFixed(2) : '790.00';
+          const cleanTitle = p.name.replace(/&#8211;/g, '-').replace(/&#8217;/g, "'").replace(/\&amp;/g, '&');
+          
+          return {
+            id: p.id,
+            name: cleanTitle,
+            sku: p.sku || `PROD-${p.id}`,
+            price: rawPrice,
+            images: p.images?.map(img => img.src) || [],
+            categories: p.categories?.map(c => c.name.toLowerCase()) || [],
+            sizes: sizes,
+            inStock: p.is_in_stock ?? true,
+            permalink: p.permalink
+          };
+        });
+
+        if (isReset) {
           setProducts(formatted);
         } else {
-          loadFallbackProducts();
+          setProducts(prev => {
+            const existingIds = new Set(prev.map(item => item.id));
+            const newItems = formatted.filter(item => !existingIds.has(item.id));
+            return [...prev, ...newItems];
+          });
         }
-      } catch (err) {
-        console.warn('Store API connection blip, loading fallback products:', err);
-        loadFallbackProducts();
-      } finally {
-        setLoading(false);
-      }
-    }
 
-    fetchCatalog();
-  }, []);
+        setPage(pageToFetch);
+        setHasMore(formatted.length >= 60);
+      } else {
+        if (isReset) loadFallbackProducts();
+        setHasMore(false);
+      }
+    } catch (err) {
+      console.warn('Store API connection blip:', err);
+      if (isReset) loadFallbackProducts();
+      setHasMore(false);
+    } finally {
+      setLoading(false);
+      setLoadingMore(false);
+    }
+  }
+
+  // Trigger fetch when category changes
+  useEffect(() => {
+    fetchCatalog(1, selectedCategory, true);
+  }, [selectedCategory]);
+
+  function handleLoadMore() {
+    if (loadingMore || !hasMore) return;
+    fetchCatalog(page + 1, selectedCategory, false);
+  }
 
   function loadFallbackProducts() {
     setProducts([
@@ -74,7 +119,7 @@ export default function App() {
         id: 79,
         name: "Nike Tech Men's Fleece Windrunner Full-Zip Jacket - Thunder Blue/Comet Blue",
         sku: "HV0949-438",
-        price: "890.00",
+        price: "1800.00",
         images: [
           "https://ghostwhite-chamois-737385.hostingersite.com/wp-content/uploads/2026/10/HV0949_438_S_1.jpg",
           "https://ghostwhite-chamois-737385.hostingersite.com/wp-content/uploads/2026/10/HV0949_438_S_2.jpg",
@@ -88,7 +133,7 @@ export default function App() {
         id: 68,
         name: "Nike Tech Fleece Windrunner Full-Zip Hoodie - Armory Navy",
         sku: "IH4302-437",
-        price: "790.00",
+        price: "1600.00",
         images: [
           "https://ghostwhite-chamois-737385.hostingersite.com/wp-content/uploads/2026/10/IH4302_437_S_1-scaled.jpg",
           "https://ghostwhite-chamois-737385.hostingersite.com/wp-content/uploads/2026/10/IH4302_437_S_2.jpg",
@@ -102,7 +147,7 @@ export default function App() {
         id: 55,
         name: "Nike Tech Fleece Tracksuit",
         sku: "HI4302-012",
-        price: "790.00",
+        price: "1600.00",
         images: [
           "https://ghostwhite-chamois-737385.hostingersite.com/wp-content/uploads/2026/10/HI4302_012_1-4.jpg",
           "https://ghostwhite-chamois-737385.hostingersite.com/wp-content/uploads/2026/10/HI4302_012_2-4.jpg"
@@ -114,16 +159,11 @@ export default function App() {
     ]);
   }
 
-  // Filter products by category and search
+  // Filter products by search query
   const filteredProducts = products.filter(p => {
-    const matchesCategory = selectedCategory === 'all' 
-      ? true 
-      : p.categories.some(c => c.includes(selectedCategory));
-      
-    const matchesSearch = p.name.toLowerCase().includes(searchQuery.toLowerCase()) || 
-                          p.sku.toLowerCase().includes(searchQuery.toLowerCase());
-                          
-    return matchesCategory && matchesSearch;
+    if (!searchQuery.trim()) return true;
+    const q = searchQuery.toLowerCase();
+    return p.name.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q);
   });
 
   // Open modal for a product
@@ -208,7 +248,7 @@ export default function App() {
                   className={selectedCategory === 'hoodies' ? 'active' : ''} 
                   onClick={() => setSelectedCategory('hoodies')}
                 >
-                  HOODIES & TECH FLEECE
+                  HOODIES & TRACKSUITS
                 </button>
               </li>
               <li>
@@ -225,6 +265,30 @@ export default function App() {
                   onClick={() => setSelectedCategory('sportswear')}
                 >
                   SPORTSWEAR
+                </button>
+              </li>
+              <li>
+                <button 
+                  className={selectedCategory === 'jackets' ? 'active' : ''} 
+                  onClick={() => setSelectedCategory('jackets')}
+                >
+                  JACKETS
+                </button>
+              </li>
+              <li>
+                <button 
+                  className={selectedCategory === 'bags' ? 'active' : ''} 
+                  onClick={() => setSelectedCategory('bags')}
+                >
+                  BAGS
+                </button>
+              </li>
+              <li>
+                <button 
+                  className={selectedCategory === 'caps' ? 'active' : ''} 
+                  onClick={() => setSelectedCategory('caps')}
+                >
+                  CAPS
                 </button>
               </li>
             </ul>
@@ -291,7 +355,7 @@ export default function App() {
               className={`cat-tab ${selectedCategory === 'hoodies' ? 'active' : ''}`}
               onClick={() => setSelectedCategory('hoodies')}
             >
-              Hoodies & Windrunners
+              Hoodies & Tracksuits
             </button>
             <button 
               className={`cat-tab ${selectedCategory === 'sneakers' ? 'active' : ''}`}
@@ -304,6 +368,24 @@ export default function App() {
               onClick={() => setSelectedCategory('sportswear')}
             >
               Sportswear
+            </button>
+            <button 
+              className={`cat-tab ${selectedCategory === 'jackets' ? 'active' : ''}`}
+              onClick={() => setSelectedCategory('jackets')}
+            >
+              Jackets & Vests
+            </button>
+            <button 
+              className={`cat-tab ${selectedCategory === 'bags' ? 'active' : ''}`}
+              onClick={() => setSelectedCategory('bags')}
+            >
+              Bags
+            </button>
+            <button 
+              className={`cat-tab ${selectedCategory === 'caps' ? 'active' : ''}`}
+              onClick={() => setSelectedCategory('caps')}
+            >
+              Caps & Beanies
             </button>
           </div>
 
@@ -373,6 +455,22 @@ export default function App() {
                 </div>
               </div>
             ))}
+          </div>
+        )}
+
+        {/* Load More Button */}
+        {!loading && hasMore && (
+          <div className="load-more-section">
+            <button 
+              className="btn-load-more" 
+              onClick={handleLoadMore}
+              disabled={loadingMore}
+            >
+              {loadingMore ? 'CHARGEMENT EN COURS...' : "CHARGER PLUS D'ARTICLES +"}
+            </button>
+            <span className="load-more-count-hint">
+              {filteredProducts.length} ARTICLES AFFICHÉS SUR PLUS DE 570 DISPONIBLES
+            </span>
           </div>
         )}
       </main>

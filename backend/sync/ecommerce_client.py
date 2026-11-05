@@ -111,6 +111,7 @@ class WooCommerceBridgeClient:
         payload = {
             "name": product_data.get("name") or product_data.get("title") or sku,
             "sku": sku,
+            "status": "publish",
             "type": "variable" if is_variable else "simple",
             "stock_status": "instock" if product_data.get("in_stock", True) else "outofstock",
         }
