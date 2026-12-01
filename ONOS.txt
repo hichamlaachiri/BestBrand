@@ -1,0 +1,166 @@
+=======================================================================
+             RAPPORT COMPARATIF OFFICIEL : FAMILLE ONOS (UNDERWEAR)    
+=======================================================================
+
+1. STATISTIQUES GENERALES :
+   - Total Articles f Caisse (avec tailles) : 32 articles (1 article supprime en test)
+   - Total Modeles f Caisse (Parents)       : 20 modeles actifs
+   - Modeles Publies f Site (En Ligne)      : 20 modeles actifs
+   - Modeles Supprimes de la Caisse         : 1 modele ('1383876 001' -> Automatiquement passe en Brouillon/Masque sur le site)
+   - Modeles Manquants                      : 0 modeles
+   - Taux de Couverture                     : 100% SYNCHRONISE ✅
+
+-----------------------------------------------------------------------
+A. LES MODELES PUBLIES SUR LE SITE (NZLO F SITE) :
+-----------------------------------------------------------------------
+1. Modele Caisse : '1383876 001' [SUPPRIME DE SMART CAISSE PAR TEST USER]
+   - Titre Site   : Under Armour Men's Boxers, Briefs &amp; Undershirts | 1383876-001
+   - SKU Site     : 1383876-001 | ID WooCommerce: #2713
+   - Prix         : 280 MAD
+   - Statut Site  : DRAFT (MASQUÉ DU SITE AUTOMATIQUEMENT) | Stock: outofstock
+   - Article Caisse: AR0000297 (1383876 001 XS | Code-barres: 196601995217) [Supprime de la base FIC]
+
+2. Modele Caisse : '13823878 001'
+   - Titre Site   : Under Armour UA Performance Tech™ Men's 6" 3-Pack Boxerjock® | 1383878-001
+   - SKU Site     : 1383878-001 | ID WooCommerce: #2745
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : XL [Code-barres: 196601922046]
+
+3. Modele Caisse : '1383880 001'
+   - Titre Site   : Under Armour UA Performance Tech™ Men's 9" 3-Pack Boxerjock | 1383880-001
+   - SKU Site     : 1383880-001 | ID WooCommerce: #2741
+   - Prix         : 300 MAD (Caisse: 300.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (3) : L [Code-barres: 196601939105], M [Code-barres: 196601939112], XL [Code-barres: 196601939136]
+
+4. Modele Caisse : '1833880 001'
+   - Titre Site   : Under Armour UA Performance Tech™ Men's 9" 3-Pack Boxerjock | 1383880-001
+   - SKU Site     : 1383880-001 | ID WooCommerce: #2741
+   - Prix         : 300 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : S [Code-barres: 196601939129]
+
+5. Modele Caisse : '1383882 001'
+   - Titre Site   : Under Armour UA Performance Tech™ Men's 3" 3-Pack Boxerjock | 1383882-001
+   - SKU Site     : 1383882-001 | ID WooCommerce: #2725
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : XL [Code-barres: 196601938832]
+
+6. Modele Caisse : '1383889 001'
+   - Titre Site   : Under Armour UA Performance Cotton Men's 6" 3-Pack Boxerjock | 1383889-001
+   - SKU Site     : 1383889-001 | ID WooCommerce: #2717
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (3) : S [Code-barres: 196601940323], L [Code-barres: 196601940309], XL [Code-barres: 196601940330]
+
+7. Modele Caisse : '1383889 025'
+   - Titre Site   : Under Armour UA Performance Cotton Men's 6" 3-Pack Boxerjock | 1383889-025
+   - SKU Site     : 1383889-025 | ID WooCommerce: #2737
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (2) : M [Code-barres: 196601940415], S [Code-barres: 196601940422]
+
+8. Modele Caisse : '1383889 100'
+   - Titre Site   : Under Armour UA Performance Cotton Men's 6" 3-Pack Boxerjock | 1383889-100
+   - SKU Site     : 1383889-100 | ID WooCommerce: #2749
+   - Prix         : 300 MAD (Caisse: 300.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (2) : L [Code-barres: 196601940705], S [Code-barres: 196601940729]
+
+9. Modele Caisse : '13893891 001'
+   - Titre Site   : Under Armour Men's UA Performance Tech™ 9" Boxerjock® | 1383891-001
+   - SKU Site     : 1383891-001 | ID WooCommerce: #2721
+   - Prix         : 300 MAD (Caisse: 300.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : L [Code-barres: 196601939907]
+
+10. Modele Caisse : '1383891 001'
+   - Titre Site   : Under Armour Men's UA Performance Tech™ 9" Boxerjock® | 1383891-001
+   - SKU Site     : 1383891-001 | ID WooCommerce: #2721
+   - Prix         : 300 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (3) : XL [Code-barres: 196601939938], M [Code-barres: 196601939914], S [Code-barres: 196601939921]
+
+11. Modele Caisse : '1383891 025' [SUPPRIMÉ DE SMART CAISSE EN TEST]
+   - Titre Site   : Under Armour UA Performance Cotton Men's 6" 3-Pack Boxerjock | 1383891-025
+   - SKU Site     : 1383891-025 | ID WooCommerce: #2756
+   - Prix         : 280 MAD
+   - Statut Site  : DRAFT (MASQUÉ DU SITE AUTOMATIQUEMENT) | Stock: outofstock
+   - Article Caisse: AR0000365 (1383891 025 L | Code-barres: 196601940002) [Supprime de la base FIC]
+
+12. Modele Caisse : '1383891 410'
+   - Titre Site   : Under Armour Men's UA Performance Tech™ 9" Boxerjock® | 1383891-410
+   - SKU Site     : 1383891-410 | ID WooCommerce: #2733
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (3) : XL [Code-barres: 196601940231], L [Code-barres: 196601940200], S [Code-barres: 196601940224]
+
+13. Modele Caisse : '1385460 432'
+   - Titre Site   : Under Armour Men's Boxers, Briefs &amp; Undershirts | 1385460-432
+   - SKU Site     : 1385460-432 | ID WooCommerce: #2729
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 198740035663]
+
+14. Modele Caisse : 'ONOS ESPANA 100'
+   - Titre Site   : UOMO Men's Cotton Boxer Briefs - Regular Fit | ONOS ESPANA 100
+   - SKU Site     : ESPANA-100 | ID WooCommerce: #2764
+   - Prix         : 25 MAD (Caisse: 25.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 9992026234636]
+
+15. Modele Caisse : 'JK2750'
+   - Titre Site   : adidas Underwear | JK2750
+   - SKU Site     : JK2750 | ID WooCommerce: #2701
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 7297624382596]
+
+16. Modele Caisse : 'JK2952'
+   - Titre Site   : adidas Regular Size S Underwear for Men | JK2952
+   - SKU Site     : JK2952 | ID WooCommerce: #2705
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 7297624405912]
+
+17. Modele Caisse : 'JL2949'
+   - Titre Site   : adidas Underwear | JL2949
+   - SKU Site     : JL2949 | ID WooCommerce: #2709
+   - Prix         : 250 MAD (Caisse: 250.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (3) : Standard [Code-barres: 7297624405783], S [Code-barres: 7297624405752], XL [Code-barres: 7297624405769]
+
+18. Modele Caisse : 'JL2949 BLACK NOIR'
+   - Titre Site   : adidas Underwear | JL2949
+   - SKU Site     : JL2949 | ID WooCommerce: #2709
+   - Prix         : 250 MAD (Caisse: 250.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : XL [Code-barres: 7297624405790]
+
+19. Modele Caisse : 'ONO LACOSTE 1'
+   - Titre Site   : Lacoste Men's boxer briefs | ONO LACOSTE 1
+   - SKU Site     : ONO LACOSTE 1 | ID WooCommerce: #2760
+   - Prix         : 100 MAD (Caisse: 100.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : XL [Code-barres: 9992026232052]
+
+20. Modele Caisse : 'ONOS ADIDAS'
+   - Titre Site   : Adidas Men's Underwear | ONOS ADIDAS
+   - SKU Site     : ONOS ADIDAS | ID WooCommerce: #2774
+   - Prix         : 250 MAD (Caisse: 250.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 9992026195831]
+
+21. Modele Caisse : 'ONOS UNDER ARMOUR'
+   - Titre Site   : Under Armour Men's Boxers, Briefs &amp; Undershirts | ONOS UNDER ARMOUR
+   - SKU Site     : ONOS UNDER ARMOUR | ID WooCommerce: #2778
+   - Prix         : 280 MAD (Caisse: 280.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 9992026200522]
+
+-----------------------------------------------------------------------
+B. LES MODELES NON PUBLIES (MANQUANTS) :
+-----------------------------------------------------------------------
+   -> AUCUN ! Kolchi les modeles dyal ONOS nzel f site a 100% !

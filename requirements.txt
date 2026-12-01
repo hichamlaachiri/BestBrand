@@ -2,7 +2,16 @@ pyodbc
 requests
 beautifulsoup4
 pillow
+numpy
 pyperclip
 python-dotenv
 pynput
-
+urllib3
+fastapi
+uvicorn
+pydantic
+python-multipart
+openpyxl
+rembg
+onnxruntime
+opencv-python

@@ -14,7 +14,7 @@ def parse_prices_from_db() -> dict[str, float]:
     """
     Parses prix.FIC and returns a dictionary of SKU -> Exact Retail Price (TTC in MAD).
     GestCaisse HyperFileSQL stores 64-bit micro-unit integers (val / 1e6)
-    with the retail price located at rec[329:337].
+    with fixed 360-byte record stride and the retail price located at rec[329:337].
     """
     if not PRIX_FIC.exists():
         return {}
@@ -24,12 +24,14 @@ def parse_prices_from_db() -> dict[str, float]:
         with open(PRIX_FIC, "rb") as f:
             data = f.read()
 
-        matches = list(re.finditer(b'[A-Z0-9]{4,8}[- ][A-Z0-9]{3,5}', data))
-        for m in matches:
-            idx = m.start()
-            rec = data[idx:idx+360]
-            sku_raw = rec[:30].decode('latin1', 'ignore').split('\x00')[0].strip()
-            if not sku_raw:
+        total_slots = len(data) // 360
+        for i in range(total_slots):
+            offset = 1 + i * 360
+            if offset + 360 > len(data):
+                break
+            rec = data[offset:offset+360]
+            sku_raw = rec[:35].decode('latin1', 'ignore').split('\x00')[0].strip()
+            if len(sku_raw) < 3:
                 continue
 
             clean_ref = re.sub(r'[\s;\.]+$', '', sku_raw).strip().upper()
@@ -38,7 +40,7 @@ def parse_prices_from_db() -> dict[str, float]:
             if len(rec) >= 337:
                 raw_int = struct.unpack('<q', rec[329:337])[0]
                 price_ttc = raw_int / 1000000.0
-                if 20.0 <= price_ttc <= 15000.0 and raw_int != 4294967296:
+                if 20.0 <= price_ttc <= 25000.0 and raw_int != 4294967296:
                     prices[clean_ref] = float(price_ttc)
                     if parent_sku not in prices or prices[parent_sku] == 0:
                         prices[parent_sku] = float(price_ttc)
@@ -68,6 +70,9 @@ def get_local_catalog() -> list[dict]:
         articles = []
 
         for idx in matches:
+            # GestCaisse HyperFileSQL tombstone: 8-byte pointer before code is 0xFF when deleted
+            if data[idx-8:idx] == b'\xff\xff\xff\xff\xff\xff\xff\xff':
+                continue
             code_art = data[idx:idx+9].decode('latin1', 'ignore').strip()
             raw_desig = data[idx-85:idx-10].decode('latin1', 'ignore').split('\x00')[0].strip()
             raw_barcode = data[idx+51:idx+75].decode('latin1', 'ignore').split('\x00')[0].strip()
@@ -91,6 +96,14 @@ def get_local_catalog() -> list[dict]:
             # Price lookup
             price = prices.get(raw_desig.upper(), prices.get(parent_sku.upper(), 0.0))
 
+            # Exact Stock Quantity from Article.FIC (float32 at offset idx-20:idx-16)
+            try:
+                stock_qty = float(struct.unpack('<f', data[idx-20:idx-16])[0])
+                if stock_qty != stock_qty or abs(stock_qty) > 100000:
+                    stock_qty = 0.0
+            except Exception:
+                stock_qty = 0.0
+
             articles.append({
                 "article_code": code_art,
                 "reference": raw_desig,
@@ -99,7 +112,8 @@ def get_local_catalog() -> list[dict]:
                 "barcode": raw_barcode if len(raw_barcode) >= 6 else "",
                 "price": price,
                 "images": local_images,
-                "in_stock": True
+                "stock_qty": round(stock_qty, 2),
+                "in_stock": stock_qty >= 1.0
             })
 
         return articles
@@ -107,42 +121,102 @@ def get_local_catalog() -> list[dict]:
         log(f"❌ Error reading local catalog from Article.FIC: {e}")
         return []
 
+class UnifiedCatalogDict(dict):
+    """Dictionary that allows lookup by canonical SKU, raw alias SKU, or normalized SKU."""
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._norm_lookup = {}
+
+    def register_norm(self, norm_key: str, model: dict, aliases: list[str] = None):
+        self._norm_lookup[norm_key] = model
+        if aliases:
+            for a in aliases:
+                n = re.sub(r'[^A-Z0-9]', '', str(a).upper())
+                if n:
+                    self._norm_lookup[n] = model
+
+    def get(self, key, default=None):
+        if not key:
+            return default
+        val = super().get(key)
+        if val is not None:
+            return val
+        val = super().get(str(key).upper())
+        if val is not None:
+            return val
+        norm = re.sub(r'[^A-Z0-9]', '', str(key).upper())
+        if norm in self._norm_lookup:
+            return self._norm_lookup[norm]
+        return default
+
+    def __getitem__(self, key):
+        val = self.get(key)
+        if val is None:
+            raise KeyError(key)
+        return val
+
 def get_grouped_catalog() -> dict[str, dict]:
     """
     Groups individual articles into Parent Models with size variations.
-    Ideal for WooCommerce Variable Products or synchronized collections.
+    Normalizes parent SKUs so look-a-likes (with _, -, or spaces) are unified into 1 model.
     """
     articles = get_local_catalog()
-    grouped = {}
+    norm_groups = {}
 
     for item in articles:
-        parent = item["parent_sku"]
-        if parent not in grouped:
-            grouped[parent] = {
+        parent = item["parent_sku"].strip()
+        norm_key = re.sub(r'[^A-Z0-9]', '', parent.upper())
+        if not norm_key:
+            norm_key = parent
+
+        if norm_key not in norm_groups:
+            norm_groups[norm_key] = {
                 "parent_sku": parent,
+                "all_skus": [parent],
                 "title": parent,
+                "barcode": item.get("barcode", ""),
                 "images": item["images"],
                 "price": item["price"],
                 "variations": []
             }
+        else:
+            # If current parent has hyphen and canonical doesn't, prefer hyphen
+            if "-" in parent and "-" not in norm_groups[norm_key]["parent_sku"]:
+                norm_groups[norm_key]["parent_sku"] = parent
+                norm_groups[norm_key]["title"] = parent
+            if parent not in norm_groups[norm_key]["all_skus"]:
+                norm_groups[norm_key]["all_skus"].append(parent)
 
-        if not grouped[parent]["images"] and item["images"]:
-            grouped[parent]["images"] = item["images"]
+        target = norm_groups[norm_key]
 
-        if not grouped[parent]["price"] and item["price"]:
-            grouped[parent]["price"] = item["price"]
+        if not target.get("barcode") and item.get("barcode"):
+            target["barcode"] = item["barcode"]
 
-        grouped[parent]["variations"].append({
+        if not target["images"] and item["images"]:
+            target["images"] = item["images"]
+
+        if not target["price"] and item["price"]:
+            target["price"] = item["price"]
+
+        target["variations"].append({
             "article_code": item["article_code"],
             "sku": item["reference"],
             "size": item["size"],
             "barcode": item["barcode"],
-            "price": item["price"]
+            "price": item["price"],
+            "stock_qty": item.get("stock_qty", 0.0),
+            "parent_sku": parent
         })
+
+    grouped = UnifiedCatalogDict()
+    for norm_key, model in norm_groups.items():
+        primary = model["parent_sku"]
+        grouped[primary] = model
+        grouped.register_norm(norm_key, model, model["all_skus"])
 
     return grouped
 
 def compute_catalog_hash(catalog: list[dict]) -> str:
-    """Computes MD5 hash of catalog items to quickly detect data changes."""
-    content = "|".join(f"{a['article_code']}:{a['reference']}:{a['price']}:{a['barcode']}" for a in catalog)
+    """Computes MD5 hash of catalog items (including live stock_qty) to quickly detect data changes."""
+    content = "|".join(f"{a['article_code']}:{a['reference']}:{a['price']}:{a['barcode']}:{a.get('stock_qty', 0.0)}" for a in catalog)
     return hashlib.md5(content.encode("utf-8")).hexdigest()

@@ -1,0 +1,165 @@
+=======================================================================
+             RAPPORT COMPARATIF OFFICIEL : FAMILLE TARBOUCH (CAPS)    
+=======================================================================
+
+1. STATISTIQUES GENERALES :
+   - Total Articles f Caisse (avec tailles) : 22 articles
+   - Total Modeles f Caisse (Parents)       : 21 modeles
+   - Modeles Publies f Site (En Ligne)      : 21 modeles (22/22 articles couverts)
+   - Modeles Manquants                      : 0 modeles (0 articles)
+   - Taux de Couverture                     : 100% COMPLET ✅
+
+-----------------------------------------------------------------------
+A. LES MODELES PUBLIES SUR LE SITE (NZLO F SITE) :
+-----------------------------------------------------------------------
+1. Modele Caisse : '130503 390'
+   - Titre Site   : Under Armour Men's Blitzing 3.0 Cap - Marine OD Green (390)
+   - SKU Site     : 130503-390 | ID WooCommerce: #2697
+   - Prix         : 200 MAD (Caisse: 0.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 9992026130413]
+
+2. Modele Caisse : '1305036 002'
+   - Titre Site   : Under Armour UA Blitzing 3.0 Men's Cap | 1305036-002
+   - SKU Site     : 1305036-002 | ID WooCommerce: #2598
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 191169572368]
+
+3. Modele Caisse : '1305457 001'
+   - Titre Site   : Under Armour UA Blitzing 3.0 Boys' Cap | 1305457-001
+   - SKU Site     : 1305457-001 | ID WooCommerce: #2560
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : S [Code-barres: 191169579947]
+
+4. Modele Caisse : '1305457 040'
+   - Titre Site   : Under Armour Blitzing 3.0 Boy's Cap 1305457-040 | 1305457-040
+   - SKU Site     : 1305457-040 | ID WooCommerce: #2552
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : S [Code-barres: 191169580004]
+
+5. Modele Caisse : '1305457348'
+   - Titre Site   : Under Armour UA Blitzing 3.0 Boys' Cap | 1305457-348
+   - SKU Site     : 1305457-348 | ID WooCommerce: #2606
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : S [Code-barres: 198634307098]
+
+6. Modele Caisse : '1305457  400'
+   - Titre Site   : Under Armour Boys' UA Blitzing 3.0 Cap - Royal Blue | 1305457-400
+   - SKU Site     : 1305457-400 | ID WooCommerce: #2646
+   - Prix         : 200 MAD (Caisse: 0.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : S [Code-barres: 191169579961]
+
+7. Modele Caisse : '1361547 012'
+   - Titre Site   : Under Armour UA Golf96 Men's Hat | 1361547-012
+   - SKU Site     : 1361547-012 | ID WooCommerce: #2628
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: outofstock
+   - Articles (1) : Standard [Code-barres: 194513883073]
+
+8. Modele Caisse : '1376700'
+   - Titre Site   : Under Armour UA Blitzing Low Men's Stretch Fit Cap | 1376700
+   - SKU Site     : 1376700 | ID WooCommerce: #2522
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (2) : M [Code-barres: 196040307633], M [Code-barres: 196040305400]
+
+9. Modele Caisse : '13767900'
+   - Titre Site   : Under Armour UA Blitzing Low Men's Stretch Fit Cap - Black / White (001)
+   - SKU Site     : 1376700-001 | ID WooCommerce: #2798
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 196040301976]
+
+10. Modele Caisse : '1376700 025'
+   - Titre Site   : Under Armour UA Blitzing Low Men's Stretch Fit Cap | 1376700-025
+   - SKU Site     : 1376700-025 | ID WooCommerce: #2576
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 197779674775]
+
+11. Modele Caisse : '13767700'
+   - Titre Site   : Under Armour UA Blitzing Low Men's Stretch Fit Cap - Halo Gray / Pitch Gray (044)
+   - SKU Site     : 1376700-044 | ID WooCommerce: #2802
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 196040308302]
+
+12. Modele Caisse : '1376700 279'
+   - Titre Site   : Under Armour UA Blitzing Low Men's Stretch Fit Cap | 1376700-279
+   - SKU Site     : 1376700-279 | ID WooCommerce: #2568
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 197779674256]
+
+13. Modele Caisse : '1376700 390'
+   - Titre Site   : Under Armour UA Blitzing Low Men's Stretch Fit Cap - Marine OD Green / Black (390)
+   - SKU Site     : 1376700-390 | ID WooCommerce: #2213
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 196040500690]
+
+14. Modele Caisse : '1376706'
+   - Titre Site   : Under Armour Women's UA Blitzing Wrapback Cap - Black (1376706-001)
+   - SKU Site     : 1376706 | ID WooCommerce: #2207
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 196040307534]
+
+15. Modele Caisse : '1383438  002'
+   - Titre Site   : Under Armour UA ArmourVent Low Men's Stretch Fit Cap - Black / Black (002)
+   - SKU Site     : 1383438-002 | ID WooCommerce: #2655
+   - Prix         : 200 MAD (Caisse: 0.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 196885567452]
+
+16. Modele Caisse : '1383438-288-M/L'
+   - Titre Site   : Under Armour UA ArmourVent Low Men's Stretch Fit Cap | 1383438-288
+   - SKU Site     : 1383438-288 | ID WooCommerce: #2621
+   - Prix         : 250 MAD (Caisse: 250.0 MAD)
+   - Statut       : PUBLISH | Stock: outofstock
+   - Articles (1) : Standard [Code-barres: 197779670555]
+
+17. Modele Caisse : '13834380-390'
+   - Titre Site   : Under Armour UA ArmourVent Low Men's Stretch Fit Cap - Marine OD Green / Black (390)
+   - SKU Site     : 1383438-390 | ID WooCommerce: #2544
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : M [Code-barres: 196885577024]
+
+18. Modele Caisse : '1383500 001'
+   - Titre Site   : Under Armour UA Printed Blitzing Cap - Black / Black | 1383500-001
+   - SKU Site     : 1383500-001 | ID WooCommerce: #2584
+   - Prix         : 200 MAD (Caisse: 200.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : XS [Code-barres: 196885786815]
+
+19. Modele Caisse : 'CN104 NORT FACE'
+   - Titre Site   : The North Face Men's Baseball Caps &amp; Trucker Hats | CN104 NORT FACE
+   - SKU Site     : CN104 NORT FACE | ID WooCommerce: #2614
+   - Prix         : 300 MAD (Caisse: 300.0 MAD)
+   - Statut       : PUBLISH | Stock: outofstock
+   - Articles (1) : Standard [Code-barres: 196575379167]
+
+20. Modele Caisse : 'FQ4992-200'
+   - Titre Site   : Nike Paris Saint-Germain Club Cap - Hemp | FQ4992-200
+   - SKU Site     : FQ4992-200 | ID WooCommerce: #2590
+   - Prix         : 150 MAD (Caisse: 150.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : S [Code-barres: 196977229787]
+
+21. Modele Caisse : 'LAN4500600579'
+   - Titre Site   : Calvin Klein Monogram Logo Baseball Cap
+   - SKU Site     : LAN4500600579 | ID WooCommerce: #2603
+   - Prix         : 300 MAD (Caisse: 300.0 MAD)
+   - Statut       : PUBLISH | Stock: instock
+   - Articles (1) : Standard [Code-barres: 8721224072094]
+
+-----------------------------------------------------------------------
+B. LES MODELES NON PUBLIES (MANQUANTS) :
+-----------------------------------------------------------------------
+   -> AUCUN ! Kolchi les modeles dyal TARBOUCH nzel f site a 100% !

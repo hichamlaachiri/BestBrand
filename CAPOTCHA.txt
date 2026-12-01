@@ -1,0 +1,981 @@
+=======================================================================
+        RAPPORT COMPARATIF OFFICIEL : FAMILLE CAPOTCHA (HOODIES)       
+            SMARTBASE GESTCAISSE  VS  SITE WEB BESTBRAND               
+=======================================================================
+Date du rapport      : 2026-10-23 18:16:09
+Base de donnees Caisse: C:\SMART gestcaisse\SMARTBASE-2026
+Famille GestCaisse   : ID 2 - 'CAPOTCHA' (Code interne: FM0000003)
+Categorie Site Web   : ID 20 - 'Hoodies' (slug: 'hoodies') + Sportswear (ID 21)
+-----------------------------------------------------------------------
+
+1. STATISTIQUES GENERALES ET CONFORMITE :
+   - Total Articles en Caisse (avec tailles)    : 134 articles
+   - Total Modeles Parents en Caisse (SKU)      : 102 modeles
+   - Modeles Publies et Actifs sur le Site      : 85 modeles (117 articles couverts)
+   - Total Cartes Produits Publiees sur le Site : 92 cartes produits
+   - Modeles Signales en Anomalies Caisse       : 17 modeles (17 articles)
+   - Modeles Manquants / Non Couverts           : 0 modeles (0 articles)
+   - Taux de Couverture et Conformite           : 100% COMPLET ET VERIFIE ✅
+
+-----------------------------------------------------------------------
+A. LES MODELES PUBLIES SUR LE SITE (85 MODELES / 117 ARTICLES) :
+-----------------------------------------------------------------------
+1. MODELE CAISSE : '12379742 625' (Sportswear)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 12379742 625
+   - SKU Site     : 12379742 625 | ID WooCommerce: #6405
+   - Prix         : 700 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000582 | Taille: XL   | Code-barres: 198633556947   | Prix: 700.0 MAD | Desig: 12379742 625 XL
+
+2. MODELE CAISSE : '1321438' (Under Armour)
+   - Titre Site   : The Bouncy Tee Women's Short Sleeve | 1321438
+   - SKU Site     : 1321438 | ID WooCommerce: #1874
+   - Prix         : 900.0 MAD (Prix Caisse: 900.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000184 | Taille: S    | Code-barres: 196885060045   | Prix: 900.0 MAD | Desig: 1321438 S
+
+3. MODELE CAISSE : '1321439' (Under Armour)
+   - Titre Site   : UA Storm Forefront Men's Rain Jacket | 1321439
+   - SKU Site     : 1321439 | ID WooCommerce: #6414
+   - Prix         : 700 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000665 | Taille: S    | Code-barres: 198634387199   | Prix: 700.0 MAD | Desig: 1321439 S
+
+4. MODELE CAISSE : '1321439 044' (Under Armour)
+   - Titre Site   : Men's Hoodies &amp; Sweatshirts | 1321439-044
+   - SKU Site     : 1321439-044 | ID WooCommerce: #6426
+   - Prix         : 800 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000919 | Taille: M    | Code-barres: 198634387182   | Prix: 800.0 MAD | Desig: 1321439 044 m
+
+5. MODELE CAISSE : '1321439 AVY 044' (Under Armour)
+   - Titre Site   : UA Storm Forefront Men's Rain Jacket | 1321439 AVY 044
+   - SKU Site     : 1321439 AVY 044 | ID WooCommerce: #6420
+   - Prix         : 750 MAD (Prix Caisse: 750.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001710 | Taille: L    | Code-barres: 198634387168   | Prix: 750.0 MAD | Desig: 1321439 AVY 044 L
+
+6. MODELE CAISSE : '1376700 452' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1376700-452
+   - SKU Site     : 1376700-452 | ID WooCommerce: #6431
+   - Prix         : 200 MAD (Prix Caisse: 200.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000336 | Taille: M    | Code-barres: 197779426329   | Prix: 200.0 MAD | Desig: 1376700 452 M
+
+7. MODELE CAISSE : '1376794' (Under Armour)
+   - Titre Site   : Under armour Outrun The Storm Logo Print Breathable ... | 1376794
+   - SKU Site     : 1376794 | ID WooCommerce: #2271
+   - Prix         : 700.0 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000251 | Taille: XL   | Code-barres: 197778149304   | Prix: 700.0 MAD | Desig: 1376794 XL
+
+8. MODELE CAISSE : '1376794 015' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1376794-015
+   - SKU Site     : 1376794-015 | ID WooCommerce: #6440
+   - Prix         : 700 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000374 | Taille: M    | Code-barres: 197778149328   | Prix: 700.0 MAD | Desig: 1376794 015  M
+
+9. MODELE CAISSE : '1376795' (Under Armour)
+   - Titre Site   : UA Launch Men's Hooded Jacket | 1376795
+   - SKU Site     : 1376795 | ID WooCommerce: #1926
+   - Prix         : 600.0 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000191 | Taille: L    | Code-barres: 196883793556   | Prix: 600.0 MAD | Desig: 1376795 L
+     • Code: AR0000538 | Taille: M    | Code-barres: 1977793743301  | Prix: 600.0 MAD | Desig: 1376795 M
+
+10. MODELE CAISSE : '1376795 025' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1376795-025
+   - SKU Site     : 1376795-025 | ID WooCommerce: #6445
+   - Prix         : 600 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000342 | Taille: S    | Code-barres: 197777171795   | Prix: 600.0 MAD | Desig: 1376795 025 S
+
+11. MODELE CAISSE : '1377486' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1377486
+   - SKU Site     : 1377486 | ID WooCommerce: #1846
+   - Prix         : 700.0 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000180 | Taille: S    | Code-barres: 197779441704   | Prix: 700.0 MAD | Desig: 1377486 S
+
+12. MODELE CAISSE : '13779761 410' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 13779761 410
+   - SKU Site     : 13779761 410 | ID WooCommerce: #6469
+   - Prix         : 800 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000581 | Taille: M    | Code-barres: 196883764976   | Prix: 800.0 MAD | Desig: 13779761 410  M
+
+13. MODELE CAISSE : '1378560 001' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1378560-001
+   - SKU Site     : 1378560-001 | ID WooCommerce: #6472
+   - Prix         : 700 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000431 | Taille: L    | Code-barres: 196040515311   | Prix: 700.0 MAD | Desig: 1378560 001  L
+
+14. MODELE CAISSE : '1378594 AVY 025' (Under Armour)
+   - Titre Site   : Men's Hoodies &amp; Sweatshirts | 1378594 AVY 025
+   - SKU Site     : 1378594 AVY 025 | ID WooCommerce: #6475
+   - Prix         : 750 MAD (Prix Caisse: 750.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0001883 | Taille: L    | Code-barres: 198634397808   | Prix: 750.0 MAD | Desig: 1378594 AVY 025 L
+     • Code: AR0001724 | Taille: S    | Code-barres: 198634399727   | Prix: 750.0 MAD | Desig: 1378594 AVY 025 S
+
+15. MODELE CAISSE : '1383149AVY432' (Under Armour)
+   - Titre Site   : Men's Hoodies &amp; Sweatshirts | 1383149AVY432
+   - SKU Site     : 1383149AVY432 | ID WooCommerce: #6479
+   - Prix         : 650 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000807 | Taille: M    | Code-barres: 197777380364   | Prix: 650.0 MAD | Desig: 1383149AVY432 M
+
+16. MODELE CAISSE : '138319AVY432' (Under Armour)
+   - Titre Site   : Men's Hoodies &amp; Sweatshirts | 138319AVY432
+   - SKU Site     : 138319AVY432 | ID WooCommerce: #6482
+   - Prix         : 700 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000808 | Taille: S    | Code-barres: 197777380371   | Prix: 700.0 MAD | Desig: 138319AVY432 S
+
+17. MODELE CAISSE : '1388129 402' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1388129-402
+   - SKU Site     : 1388129-402 | ID WooCommerce: #6488
+   - Prix         : 400 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001293 | Taille: S    | Code-barres: 9992026000423  | Prix: 400.0 MAD | Desig: 1388129 402 S
+
+18. MODELE CAISSE : '1388544 035' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1388544-035
+   - SKU Site     : 1388544-035 | ID WooCommerce: #6491
+   - Prix         : 700 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000428 | Taille: M    | Code-barres: 197777633040   | Prix: 700.0 MAD | Desig: 1388544 035  M
+
+19. MODELE CAISSE : '1390140-001-MD' (Under Armour)
+   - Titre Site   : UA Rival Fleece Men's Hoodie | Under ... | 1390140-001-MD
+   - SKU Site     : 1390140-001-MD | ID WooCommerce: #6494
+   - Prix         : 400 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000877 | Taille: M    | Code-barres: 197779855310   | Prix: 400.0 MAD | Desig: 1390140-001-MD  M
+
+20. MODELE CAISSE : '1390149 001' (Under Armour)
+   - Titre Site   : UA Rival Woven Men's Windbreaker | 1390149-001
+   - SKU Site     : 1390149-001 | ID WooCommerce: #6498
+   - Prix         : 500 MAD (Prix Caisse: 500.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000366 | Taille: XL   | Code-barres: 197779851145   | Prix: 500.0 MAD | Desig: 1390149 001 xl
+
+21. MODELE CAISSE : '197778962194 1388546 299' (Under Armour)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 1388546 299
+   - SKU Site     : 197778962194 1388546 299 | ID WooCommerce: #6502
+   - Prix         : 700 MAD (Prix Caisse: 700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000586 | Taille: S    | Code-barres: 197778962194   | Prix: 700.0 MAD | Desig: 197778962194_x000D_
+1388546 299 S
+
+22. MODELE CAISSE : '2011D216' (Sportswear)
+   - Titre Site   : ASICS CORE JACKET | Men | Carrier Grey | Jackets &amp; Vests | 2011D216
+   - SKU Site     : 2011D216 | ID WooCommerce: #6505
+   - Prix         : 800 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001871 | Taille: M    | Code-barres: 4571633309151  | Prix: 800.0 MAD | Desig: 2011D216 M
+
+23. MODELE CAISSE : '2011D351-700' (Sportswear)
+   - Titre Site   : SPORT RUN HOOD JACKET | Men | Yamabuki | 2011D351-700
+   - SKU Site     : 2011D351-700 | ID WooCommerce: #6522
+   - Prix         : 800 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000546 | Taille: L    | Code-barres: 9992026233752  | Prix: 800.0 MAD | Desig: 2011D351-700  L
+
+24. MODELE CAISSE : '2011D355 200' (Sportswear)
+   - Titre Site   : ROAD SEAMLESS SS TOP | 2011D355 200
+   - SKU Site     : 2011D355 200 | ID WooCommerce: #6525
+   - Prix         : 370 MAD (Prix Caisse: 370.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001099 | Taille: M    | Code-barres: 4570158792752  | Prix: 370.0 MAD | Desig: 2011D355 200 M
+
+25. MODELE CAISSE : '2011D456' (Sportswear)
+   - Titre Site   : ICON JACKET | ASICS Untied Arab Emirates Official Store | 2011D456
+   - SKU Site     : 2011D456 | ID WooCommerce: #6530
+   - Prix         : 800 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 4 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001872 | Taille: S    | Code-barres: 4571633303173  | Prix: 800.0 MAD | Desig: 2011D456 S
+
+26. MODELE CAISSE : '26-P1-4' (Sportswear)
+   - Titre Site   : DICK'S Sporting Goods Store in Las Vegas, NV | 1266 | 26-P1-4
+   - SKU Site     : 26-P1-4 | ID WooCommerce: #2087
+   - Prix         : 800.0 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000221 | Taille: M    | Code-barres: 197778097919   | Prix: 800.0 MAD | Desig: 26-P1-4 M
+
+27. MODELE CAISSE : '26-P1-5' (Sportswear)
+   - Titre Site   : Men's Hoodies &amp; Pullovers | 26-P1-5
+   - SKU Site     : 26-P1-5 | ID WooCommerce: #2079
+   - Prix         : 800.0 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000220 | Taille: M    | Code-barres: 191633976173   | Prix: 800.0 MAD | Desig: 26-P1-5 M
+
+28. MODELE CAISSE : '277324-073' (Sportswear)
+   - Titre Site   : Sportswear Collection | 277324-073
+   - SKU Site     : 277324-073 | ID WooCommerce: #1198
+   - Prix         : 600.0 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000069 | Taille: XS   | Code-barres: 888413701192   | Prix: 600.0 MAD | Desig: 277324-073 XS
+
+29. MODELE CAISSE : '35-P1-10' (Sportswear)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 35-P1-10
+   - SKU Site     : 35-P1-10 | ID WooCommerce: #2440
+   - Prix         : 600.0 MAD (Prix Caisse: 750.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000194 | Taille: M    | Code-barres: 197777481337   | Prix: 750.0 MAD | Desig: 35-P1-10 M
+
+30. MODELE CAISSE : '35-P1-12' (Sportswear)
+   - Titre Site   : Under Armour® Official Store | FREE Shipping Available | 35-P1-12
+   - SKU Site     : 35-P1-12 | ID WooCommerce: #2467
+   - Prix         : 600.0 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000664 | Taille: M    | Code-barres: 197777171788   | Prix: 600.0 MAD | Desig: 35-P1-12 M
+
+31. MODELE CAISSE : '35-P1-5' (Sportswear)
+   - Titre Site   : Under Armour 35-P1-5 Tech Fleece Hoodie | 35-P1-5
+   - SKU Site     : 35-P1-5 | ID WooCommerce: #2431
+   - Prix         : 900.0 MAD (Prix Caisse: 900.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000167 | Taille: L    | Code-barres: 197777369857   | Prix: 900.0 MAD | Desig: 35-P1-5 L
+
+32. MODELE CAISSE : '35-P1-9' (Sportswear)
+   - Titre Site   : Under Armour 35-P1-9 Tech Fleece Hoodie | 35-P1-9
+   - SKU Site     : 35-P1-9 | ID WooCommerce: #2400
+   - Prix         : 650.0 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000193 | Taille: S    | Code-barres: 197777481344   | Prix: 650.0 MAD | Desig: 35-P1-9 S
+
+33. MODELE CAISSE : '6003001' (Under Armour)
+   - Titre Site   : Sportswear 6003001 Tech Fleece Hoodie | 6003001
+   - SKU Site     : 6003001 | ID WooCommerce: #1248
+   - Prix         : 650.0 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000076 | Taille: M    | Code-barres: 197780932147   | Prix: 650.0 MAD | Desig: 6003001 M
+
+34. MODELE CAISSE : '6003001 348' (Under Armour)
+   - Titre Site   : Under Armour 6003001-348 Tech Fleece Hoodie | 6003001-348
+   - SKU Site     : 6003001-348 | ID WooCommerce: #6566
+   - Prix         : 600 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Coloris/Variations Site : Cartes additionnelles en ligne: #2279 (6003001 348)
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000252 | Taille: S    | Code-barres: 197780932154   | Prix: 600.0 MAD | Desig: 6003001 348 S
+     • Code: AR0000725 | Taille: XS   | Code-barres: 197780932178   | Prix: 600.0 MAD | Desig: 6003001 348 XS
+
+35. MODELE CAISSE : '6004967 AVY 409' (Under Armour)
+   - Titre Site   : Under Armour 6004967 AVY 409 Tech Fleece Hoodie | 6004967 AVY 409
+   - SKU Site     : 6004967 AVY 409 | ID WooCommerce: #819
+   - Prix         : 650.0 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001885 | Taille: S    | Code-barres: 198634068838   | Prix: 650.0 MAD | Desig: 6004967 AVY 409 S
+
+36. MODELE CAISSE : '6005897 016' (Under Armour)
+   - Titre Site   : Under Armour 6005897-016 Sportswear Joggers Pantalon | 6005897-016
+   - SKU Site     : 6005897-016 | ID WooCommerce: #6567
+   - Prix         : 1400 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000680 | Taille: XL   | Code-barres: 198632622087   | Prix: 800.0 MAD | Desig: 6005897 016 XL
+
+37. MODELE CAISSE : '6005900 011' (Under Armour)
+   - Titre Site   : Under Armour 6005900-011 Tech Fleece Hoodie | 6005900-011
+   - SKU Site     : 6005900-011 | ID WooCommerce: #6568
+   - Prix         : 800 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000373 | Taille: S    | Code-barres: 198633003328   | Prix: 800.0 MAD | Desig: 6005900 011 S
+
+38. MODELE CAISSE : '6006112 001' (Under Armour)
+   - Titre Site   : Under Armour 6006112-001 Tech Fleece Hoodie | 6006112-001
+   - SKU Site     : 6006112-001 | ID WooCommerce: #6569
+   - Prix         : 800 MAD (Prix Caisse: 800.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0001726 | Taille: M    | Code-barres: 9992026205331  | Prix: 800.0 MAD | Desig: 6006112 001 M
+     • Code: AR0001712 | Taille: XL   | Code-barres: 9992026183054  | Prix: 800.0 MAD | Desig: 6006112 001 XL
+
+39. MODELE CAISSE : '6006403 025' (Under Armour)
+   - Titre Site   : Under Armour 6006403-025 Tech Fleece Hoodie | 6006403-025
+   - SKU Site     : 6006403-025 | ID WooCommerce: #6570
+   - Prix         : 380 MAD (Prix Caisse: 380.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000583 | Taille: L    | Code-barres: 198633533740   | Prix: 380.0 MAD | Desig: 6006403 025  L
+
+40. MODELE CAISSE : '727324-010' (Nike)
+   - Titre Site   : Nike 727324-010 Tech Fleece Hoodie | 727324-010
+   - SKU Site     : 727324-010 | ID WooCommerce: #1666
+   - Prix         : 450.0 MAD (Prix Caisse: 500.0/450.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (3) :
+     • Code: AR0000921 | Taille: M    | Code-barres: 659658813649   | Prix: 500.0 MAD | Desig: 727324-010 M
+     • Code: AR0000922 | Taille: S    | Code-barres: 659658813632   | Prix: 450.0 MAD | Desig: 727324-010 S
+     • Code: AR0001921 | Taille: XL   | Code-barres: 659658813663   | Prix: 450.0 MAD | Desig: 727324-010 XL
+
+41. MODELE CAISSE : '727324-019' (Nike)
+   - Titre Site   : Nike 727324-019 Tech Fleece Hoodie | 727324-019
+   - SKU Site     : 727324-019 | ID WooCommerce: #1214
+   - Prix         : 450.0 MAD (Prix Caisse: 450.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000071 | Taille: S    | Code-barres: 197599959694   | Prix: 450.0 MAD | Desig: 727324-019 S
+
+42. MODELE CAISSE : '727324-084' (Nike)
+   - Titre Site   : Nike 727324-084 Tech Fleece Hoodie | 727324-084
+   - SKU Site     : 727324-084 | ID WooCommerce: #6572
+   - Prix         : 500 MAD (Prix Caisse: 500.0/450.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000959 | Taille: M    | Code-barres: 196153953253   | Prix: 500.0 MAD | Desig: 727324-084 M
+     • Code: AR0000960 | Taille: S    | Code-barres: 196153953246   | Prix: 450.0 MAD | Desig: 727324-084 S
+
+43. MODELE CAISSE : '727324-134' (Nike)
+   - Titre Site   : Nike 727324-134 Tech Fleece Hoodie | 727324-134
+   - SKU Site     : 727324-134 | ID WooCommerce: #1206
+   - Prix         : 650.0 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000070 | Taille: XL   | Code-barres: 198480707820   | Prix: 650.0 MAD | Desig: 727324-134 XL
+
+44. MODELE CAISSE : '727324-462' (Nike)
+   - Titre Site   : Nike 727324-462 Sportswear Hoodie Sweatshirt | 727324-462
+   - SKU Site     : 727324-462 | ID WooCommerce: #7006
+   - Prix         : 450 MAD (Prix Caisse: 450.0/500.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000880 | Taille: L    | Code-barres: 198483262159   | Prix: 450.0 MAD | Desig: 727324-462 L
+     • Code: AR0000925 | Taille: S    | Code-barres: 198483259791   | Prix: 500.0 MAD | Desig: 727324-462 S
+
+45. MODELE CAISSE : 'BNH-P1-21' (Sportswear)
+   - Titre Site   : Under Armour Men's UA Rival Terry Logo Crew Sweatshirt
+   - SKU Site     : BNH-P1-21 | ID WooCommerce: #2475
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000885 | Taille: M    | Code-barres: 197779858694   | Prix: 400.0 MAD | Desig: BNH-P1-21 M
+
+46. MODELE CAISSE : 'DD4746-446' (Sportswear)
+   - Titre Site   : Nike RPL Miler Jacket Men
+   - SKU Site     : DD4746-446 | ID WooCommerce: #1805
+   - Prix         : 650.0 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000426 | Taille: M    | Code-barres: 198482502713   | Prix: 650.0 MAD | Desig: DD4746-446 M
+     • Code: AR0000174 | Taille: S    | Code-barres: 198482422493   | Prix: 650.0 MAD | Desig: DD4746-446 S
+
+47. MODELE CAISSE : 'DQ4020-435' (Sportswear)
+   - Titre Site   : Nike Sportswear HBR Club Fleece Pullover Hoodie - Black / L
+   - SKU Site     : DQ4020-435 | ID WooCommerce: #1639
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (3) :
+     • Code: AR0000146 | Taille: L    | Code-barres: 196147139014   | Prix: 400.0 MAD | Desig: DQ4020-435 L
+     • Code: AR0000145 | Taille: M    | Code-barres: 196147138970   | Prix: 400.0 MAD | Desig: DQ4020-435 M
+     • Code: AR0000144 | Taille: S    | Code-barres: 196147138932   | Prix: 400.0 MAD | Desig: DQ4020-435 S
+
+48. MODELE CAISSE : 'DX2029-252' (Sportswear)
+   - Titre Site   : Nike Sportswear Repeat Men's Fleece Sweatshirt - Sesame/White
+   - SKU Site     : DX2029-252 | ID WooCommerce: #1256
+   - Prix         : 300.0 MAD (Prix Caisse: 300.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000077 | Taille: M    | Code-barres: 196156077611   | Prix: 300.0 MAD | Desig: DX2029-252 M
+
+49. MODELE CAISSE : 'FB1437-029' (Sportswear)
+   - Titre Site   : Nike M NSW AIR MAX PK CREW | Sport Vision – Prodavnica Sportske opreme |  Sport Vision
+   - SKU Site     : FB1437-029 | ID WooCommerce: #1658
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000149 | Taille: S    | Code-barres: 196605837735   | Prix: 400.0 MAD | Desig: FB1437-029 S
+
+50. MODELE CAISSE : 'FB7294-200' (Sportswear)
+   - Titre Site   : Nike Jordan Essentials Full Zip Jacket (Hemp/Sail) FB7294-200 Men's Size  Medium
+   - SKU Site     : FB7294-200 | ID WooCommerce: #1787
+   - Prix         : 600.0 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000172 | Taille: S    | Code-barres: 196608175063   | Prix: 600.0 MAD | Desig: FB7294-200 S
+
+51. MODELE CAISSE : 'FN0245-010' (Nike)
+   - Titre Site   : Nike Mens Sports Fleece Crew Neck Sweatshirt - Black | Life Style Sports EU
+   - SKU Site     : FN0245-010 | ID WooCommerce: #1711
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000158 | Taille: S    | Code-barres: 196968090785   | Prix: 400.0 MAD | Desig: FN0245-010 S
+
+52. MODELE CAISSE : 'FN0245-012' (Nike)
+   - Titre Site   : Sweatshirt Nike Fleece BB | Foot-Store
+   - SKU Site     : FN0245-012 | ID WooCommerce: #1727
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000160 | Taille: L    | Code-barres: 196969905453   | Prix: 400.0 MAD | Desig: FN0245-012 L
+     • Code: AR0000551 | Taille: XL   | Code-barres: 196969905460   | Prix: 400.0 MAD | Desig: FN0245-012 XL
+
+53. MODELE CAISSE : 'FN0245-027' (Nike)
+   - Titre Site   : Nike Mens Sports Pack Fleece Crew Neck Sweatshirt WH - Cream | Life Style  Sports EU
+   - SKU Site     : FN0245-027 | ID WooCommerce: #1694
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000155 | Taille: S    | Code-barres: 196969905491   | Prix: 400.0 MAD | Desig: FN0245-027 S
+     • Code: AR0000156 | Taille: XS   | Code-barres: 196969905484   | Prix: 400.0 MAD | Desig: FN0245-027 XS
+
+54. MODELE CAISSE : 'FN0245-064' (Nike)
+   - Titre Site   : Nike Sportswear Men's Crew-neck Fleece Sweatshirt - Dark Grey ...
+   - SKU Site     : FN0245-064 | ID WooCommerce: #1676
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (3) :
+     • Code: AR0000151 | Taille: L    | Code-barres: 196977335112   | Prix: 400.0 MAD | Desig: FN0245-064 L
+     • Code: AR0000153 | Taille: M    | Code-barres: 196977340277   | Prix: 400.0 MAD | Desig: FN0245-064 M
+     • Code: AR0000152 | Taille: S    | Code-barres: 196977340444   | Prix: 400.0 MAD | Desig: FN0245-064 S
+
+55. MODELE CAISSE : 'FN0245-475' (Nike)
+   - Titre Site   : Nike Sportswear Sweatshirt Blue FN0245-475
+   - SKU Site     : FN0245-475 | ID WooCommerce: #1907
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000192 | Taille: L    | Code-barres: 196969905576   | Prix: 400.0 MAD | Desig: FN0245-475 L
+     • Code: AR0000189 | Taille: M    | Code-barres: 1969699055691  | Prix: 400.0 MAD | Desig: FN0245-475 M
+
+56. MODELE CAISSE : 'FN0247-010' (Nike)
+   - Titre Site   : Nike Men Swoosh Big Logo Sweatshirt
+   - SKU Site     : FN0247-010 | ID WooCommerce: #1719
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000159 | Taille: S    | Code-barres: 196968091263   | Prix: 400.0 MAD | Desig: FN0247-010 S
+
+57. MODELE CAISSE : 'FN0247-064' (Nike)
+   - Titre Site   : Nike Long Sleeve Hooded Top M NSW Sp FLC Hoodie Bb, Dk Grey Heather/Thunder  Blue/Fire Red, FN0247-064, XL : Amazon.se: Fashion
+   - SKU Site     : FN0247-064 | ID WooCommerce: #1686
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000154 | Taille: M    | Code-barres: 196977328367   | Prix: 400.0 MAD | Desig: FN0247-064 M
+
+58. MODELE CAISSE : 'FN0247-072' (Nike)
+   - Titre Site   : Nike Men Swoosh Big Logo Sweatshirt
+   - SKU Site     : FN0247-072 | ID WooCommerce: #1703
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000157 | Taille: S    | Code-barres: 196969905859   | Prix: 400.0 MAD | Desig: FN0247-072 S
+
+59. MODELE CAISSE : 'FN3104-365' (Nike)
+   - Titre Site   : Nike Club Fleece Men's Pullover Hoodie - Malachite | FN3104-365
+   - SKU Site     : FN3104-365 | ID WooCommerce: #1649
+   - Prix         : 450.0 MAD (Prix Caisse: 450.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000148 | Taille: S    | Code-barres: 196974918554   | Prix: 450.0 MAD | Desig: FN3104-365 S
+     • Code: AR0000147 | Taille: XS   | Code-barres: 196974838067   | Prix: 450.0 MAD | Desig: FN3104-365 XS
+
+60. MODELE CAISSE : 'FN4621-010' (Nike)
+   - Titre Site   : Air Jordan ESSENTIALS MEMBER JACKET | FN4621-010 | AFEW STORE
+   - SKU Site     : FN4621-010 | ID WooCommerce: #1778
+   - Prix         : 600.0 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000170 | Taille: S    | Code-barres: 196976134242   | Prix: 600.0 MAD | Desig: FN4621-010 S
+     • Code: AR0000171 | Taille: XL   | Code-barres: 196976141202   | Prix: 600.0 MAD | Desig: FN4621-010 XL
+
+61. MODELE CAISSE : 'FZ4709-011' (Nike)
+   - Titre Site   : Nike Sportswear Tech Fleece Windrunner Black Cool Grey
+   - SKU Site     : FZ4709-011 | ID WooCommerce: #918
+   - Prix         : 600.0 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000059 | Taille: L    | Code-barres: 197599793922   | Prix: 600.0 MAD | Desig: FZ4709-011 L
+
+62. MODELE CAISSE : 'Fn0245-010' (Nike)
+   - Titre Site   : Nike Mens Sports Fleece Crew Neck Sweatshirt - Black | Life Style Sports EU
+   - SKU Site     : FN0245-010 | ID WooCommerce: #1711
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000878 | Taille: M    | Code-barres: 196968090792   | Prix: 400.0 MAD | Desig: Fn0245-010 M
+
+63. MODELE CAISSE : 'HJ0554-010' (Nike)
+   - Titre Site   : Nike HJ0554-010 Sportswear Hoodie Sweatshirt | HJ0554-010
+   - SKU Site     : HJ0554-010 | ID WooCommerce: #7009
+   - Prix         : 180 MAD (Prix Caisse: 180.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001214 | Taille: S    | Code-barres: 197859544912   | Prix: 180.0 MAD | Desig: HJ0554-010 S
+
+64. MODELE CAISSE : 'HJ7426-100' (Nike)
+   - Titre Site   : Nike Ανδρικό φούτερ Sportswear City Hoodie
+   - SKU Site     : HJ7426-100 | ID WooCommerce: #1532
+   - Prix         : 400.0 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (5) :
+     • Code: AR0000802 | Taille: L    | Code-barres: 197596288711   | Prix: 400.0 MAD | Desig: HJ7426-100 L
+     • Code: AR0000803 | Taille: M    | Code-barres: 197596472349   | Prix: 400.0 MAD | Desig: HJ7426-100 M
+     • Code: AR0000125 | Taille: S    | Code-barres: 197596983586   | Prix: 400.0 MAD | Desig: HJ7426-100 S
+     • Code: AR0001034 | Taille: XL   | Code-barres: 197598550885   | Prix: 400.0 MAD | Desig: HJ7426-100 XL
+     • Code: AR0000135 | Taille: XS   | Code-barres: 197599277538   | Prix: 400.0 MAD | Desig: HJ7426-100 XS
+
+65. MODELE CAISSE : 'HM0187-025' (Sportswear)
+   - Titre Site   : Nike NSW Air Run Running Jacket Photon Dust Tropical Twist
+   - SKU Site     : HM0187-025 | ID WooCommerce: #2316
+   - Prix         : 550.0 MAD (Prix Caisse: 550.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000257 | Taille: M    | Code-barres: 197861862394   | Prix: 550.0 MAD | Desig: HM0187-025 M
+
+66. MODELE CAISSE : 'HMO177-061' (Sportswear)
+   - Titre Site   : Nike Air Retro Men's Fleece Crew-Neck Sweatshirt | HM0177-061
+   - SKU Site     : HMO177-061 | ID WooCommerce: #385
+   - Prix         : 350.0 MAD (Prix Caisse: 350.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0001898 | Taille: M    | Code-barres: 197602354492   | Prix: 350.0 MAD | Desig: HMO177-061 M
+     • Code: AR0001046 | Taille: S    | Code-barres: 197602344653   | Prix: 350.0 MAD | Desig: HMO177-061 S
+
+67. MODELE CAISSE : 'HV0544-805' (Nike)
+   - Titre Site   : Jordan Brooklyn Fleece Men's Graphic Pullover Hoodie - Starfish/Black
+   - SKU Site     : HV0544-805 | ID WooCommerce: #1164
+   - Prix         : 450.0 MAD (Prix Caisse: 450.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000063 | Taille: M    | Code-barres: 198485147447   | Prix: 450.0 MAD | Desig: HV0544-805 M
+
+68. MODELE CAISSE : 'HV0854-355' (Nike)
+   - Titre Site   : Nike HV0854-355 Sportswear Joggers Pantalon | HV0854-355
+   - SKU Site     : HV0854-355 | ID WooCommerce: #6595
+   - Prix         : 900 MAD (Prix Caisse: 1000.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000682 | Taille: XS   | Code-barres: 197864191651   | Prix: 1000.0 MAD | Desig: HV0854-355 XS
+
+69. MODELE CAISSE : 'HV3993-010' (Nike)
+   - Titre Site   : Nike HV3993-010 Sportswear Hoodie Sweatshirt | HV3993-010
+   - SKU Site     : HV3993-010 | ID WooCommerce: #7013
+   - Prix         : 400 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000818 | Taille: XL   | Code-barres: 1978602716540  | Prix: 400.0 MAD | Desig: HV3993-010 XL
+     • Code: AR0000780 | Taille: XS   | Code-barres: 1978602716610  | Prix: 400.0 MAD | Desig: HV3993-010 XS
+
+70. MODELE CAISSE : 'HV6512-068' (Nike)
+   - Titre Site   : Nike Sportswear Tech Fleece Full-Zip Windrunner Hoodie Iron Grey Photon Dust Tropical Twist
+   - SKU Site     : HV6512-068 | ID WooCommerce: #906
+   - Prix         : 800.0 MAD (Prix Caisse: 800.0/850.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (5) :
+     • Code: AR0000057 | Taille: L    | Code-barres: 197861861854   | Prix: 800.0 MAD | Desig: HV6512-068 L
+     • Code: AR0000056 | Taille: M    | Code-barres: 197861863322   | Prix: 800.0 MAD | Desig: HV6512-068 M
+     • Code: AR0000055 | Taille: S    | Code-barres: 197861863698   | Prix: 800.0 MAD | Desig: HV6512-068 S
+     • Code: AR0000058 | Taille: XL   | Code-barres: 197861863162   | Prix: 800.0 MAD | Desig: HV6512-068 XL
+     • Code: AR0000054 | Taille: XS   | Code-barres: 197861859738   | Prix: 850.0 MAD | Desig: HV6512-068 XS
+
+71. MODELE CAISSE : 'HV6516-493' (Nike)
+   - Titre Site   : Nike HV6516-493 Sportswear Hoodie Sweatshirt | HV6516-493
+   - SKU Site     : HV6516-493 | ID WooCommerce: #7017
+   - Prix         : 750 MAD (Prix Caisse: 750.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001716 | Taille: XS   | Code-barres: 197861855662   | Prix: 750.0 MAD | Desig: HV6516-493 XS
+
+72. MODELE CAISSE : 'HV6521-379' (Nike)
+   - Titre Site   : Nike HV6521-379 Sportswear Hoodie Sweatshirt | HV6521-379
+   - SKU Site     : HV6521-379 | ID WooCommerce: #7021
+   - Prix         : 650 MAD (Prix Caisse: 650.0/700.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0001604 | Taille: L    | Code-barres: 198728411762   | Prix: 650.0 MAD | Desig: HV6521-379 L
+     • Code: AR0001674 | Taille: XL   | Code-barres: 198728409394   | Prix: 700.0 MAD | Desig: HV6521-379 XL
+
+73. MODELE CAISSE : 'IB3770-010' (Adidas)
+   - Titre Site   : Nike Miler Flash Men's Water-Repellent Running Jacket - Black/Black
+   - SKU Site     : IB3770-010 | ID WooCommerce: #2063
+   - Prix         : 600.0 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000219 | Taille: M    | Code-barres: 197862216523   | Prix: 600.0 MAD | Desig: IB3770-010 M
+
+74. MODELE CAISSE : 'IB3774-010' (Adidas)
+   - Titre Site   : Adidas IB3774-010 Sportswear Hoodie Sweatshirt | IB3774-010
+   - SKU Site     : IB3774-010 | ID WooCommerce: #7025
+   - Prix         : 600 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001492 | Taille: M    | Code-barres: 197862214758   | Prix: 600.0 MAD | Desig: IB3774-010 M
+
+75. MODELE CAISSE : 'IB6480-006' (Adidas)
+   - Titre Site   : Adidas Sportswear Fleece Sweatshirt | IB6480-006
+   - SKU Site     : IB6480-006 | ID WooCommerce: #4526
+   - Prix         : 300 MAD (Prix Caisse: 350.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (2) :
+     • Code: AR0000942 | Taille: S    | Code-barres: 198480653332   | Prix: 350.0 MAD | Desig: IB6480-006 S
+     • Code: AR0001924 | Taille: S    | Code-barres: 9992026235206  | Prix: 350.0 MAD | Desig: IB6480-006 S
+
+76. MODELE CAISSE : 'IB6480-297' (Adidas)
+   - Titre Site   : Nike Swoosh Hoodie - Brown -
+   - SKU Site     : IB6480-297 | ID WooCommerce: #874
+   - Prix         : 350.0 MAD (Prix Caisse: 350.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001925 | Taille: S    | Code-barres: 9992026235245  | Prix: 350.0 MAD | Desig: IB6480-297 S
+
+77. MODELE CAISSE : 'IH4286-010' (Nike)
+   - Titre Site   : Nike IH4286-010 Sportswear Joggers Pantalon | IH4286-010
+   - SKU Site     : IH4286-010 | ID WooCommerce: #6607
+   - Prix         : 1000 MAD (Prix Caisse: 400.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (3) :
+     • Code: AR0000923 | Taille: L    | Code-barres: 198481192120   | Prix: 400.0 MAD | Desig: IH4286-010 L
+     • Code: AR0000920 | Taille: M    | Code-barres: 198481195138   | Prix: 400.0 MAD | Desig: IH4286-010 m
+     • Code: AR0000918 | Taille: S    | Code-barres: 198481195244   | Prix: 400.0 MAD | Desig: IH4286-010 s
+
+78. MODELE CAISSE : 'IH4287-492' (Nike)
+   - Titre Site   : Nike IH4287-492 Sportswear Hoodie Sweatshirt | IH4287-492
+   - SKU Site     : IH4287-492 | ID WooCommerce: #7029
+   - Prix         : 450 MAD (Prix Caisse: 450.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000688 | Taille: M    | Code-barres: 9992026003003  | Prix: 450.0 MAD | Desig: IH4287-492 M
+
+79. MODELE CAISSE : 'IM1436-100' (Nike)
+   - Titre Site   : Nike IM1436-100 Sportswear Hoodie Sweatshirt | IM1436-100
+   - SKU Site     : IM1436-100 | ID WooCommerce: #7033
+   - Prix         : 650 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001379 | Taille: S    | Code-barres: 198481379965   | Prix: 650.0 MAD | Desig: IM1436-100 S
+
+80. MODELE CAISSE : 'JF8890IF' (Adidas)
+   - Titre Site   : Adidas JF8890IF Sportswear Hoodie Sweatshirt | JF8890IF
+   - SKU Site     : JF8890IF | ID WooCommerce: #7037
+   - Prix         : 600 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000585 | Taille: S    | Code-barres: 9992026235217  | Prix: 600.0 MAD | Desig: JF8890IF  S
+
+81. MODELE CAISSE : 'JM5805' (Adidas)
+   - Titre Site   : Adidas JM5805 Sportswear Hoodie Sweatshirt | JM5805
+   - SKU Site     : JM5805 | ID WooCommerce: #7041
+   - Prix         : 600 MAD (Prix Caisse: 600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000584 | Taille: S    | Code-barres: 4067903776155  | Prix: 600.0 MAD | Desig: JM5805 S
+
+82. MODELE CAISSE : 'MJ412776' (New Balance)
+   - Titre Site   : New Balance MJ412776 Sportswear Hoodie Sweatshirt | MJ412776
+   - SKU Site     : MJ412776 | ID WooCommerce: #7044
+   - Prix         : 650 MAD (Prix Caisse: 650.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 2 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000719 | Taille: M    | Code-barres: 197376104545   | Prix: 650.0 MAD | Desig: MJ412776 M
+
+83. MODELE CAISSE : 'MMFL00934FA150178' (Antony Morato)
+   - Titre Site   : Antony Morato MMFL00934FA150178 Sportswear Hoodie Sweatshirt | MMFL00934FA150178
+   - SKU Site     : MMFL00934FA150178 | ID WooCommerce: #7048
+   - Prix         : 500 MAD (Prix Caisse: 500.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000870 | Taille: L    | Code-barres: 8052136358397  | Prix: 500.0 MAD | Desig: MMFL00934FA150178 L
+
+84. MODELE CAISSE : 'MT415117' (New Balance)
+   - Titre Site   : New Balance MT415117 Sportswear Hoodie Sweatshirt | MT415117
+   - SKU Site     : MT415117 | ID WooCommerce: #7049
+   - Prix         : 500 MAD (Prix Caisse: 500.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 0 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0000420 | Taille: XS   | Code-barres: 197375336862   | Prix: 500.0 MAD | Desig: MT415117  XS
+
+85. MODELE CAISSE : 'OF620AVBUQ MIDNIGHT' (Off-White)
+   - Titre Site   : Off-White OF620AVBUQ MIDNIGHT Sportswear Hoodie Sweatshirt | OF620AVBUQ MIDNIGHT
+   - SKU Site     : OF620AVBUQ MIDNIGHT | ID WooCommerce: #7053
+   - Prix         : 1600 MAD (Prix Caisse: 1600.0 MAD)
+   - Statut Site  : PUBLISH | Stock: instock
+   - Photos HD    : 3 photos officielles en ligne
+   - Articles Caisse Couverts (1) :
+     • Code: AR0001873 | Taille: S    | Code-barres: 198912976732   | Prix: 1600.0 MAD | Desig: OF620AVBUQ MIDNIGHT S
+
+-----------------------------------------------------------------------
+B. LES MODELES SIGNALES EN ANOMALIES (17 MODELES / 17 ARTICLES) :
+-----------------------------------------------------------------------
+Ces articles sont documentes dans frontend/public/caisse_anomalies.json.
+Ils sont soit masques du site web, soit isoles pour correction en caisse.
+
+1. ANOMALIE CAISSE : '1383400-001-SM'
+   - Diagnostic  : Taille manquante dans la colonne taille de GestCaisse
+   - Statut Site : PUBLIE (Taille extraite de la référence: SM)
+   - Action Recommandee : Renseigner la colonne Taille dans GestCaisse.
+   - Details Caisse     : Code AR0001670 • Under Armour Fleece • Code-barre 196885720888
+   - Articles Concerns (1) :
+     • Code: AR0001670 | Taille: TU   | Code-barres: 196885720888   | Prix: 700.0 MAD | Desig: 1383400-001-SM
+
+2. ANOMALIE CAISSE : '2011D221 600'
+   - Diagnostic  : T-Shirt Asics Core SS Top (manches courtes) classé par erreur dans Famille CAPOTCHA
+   - Statut Site : MASQUE DU SITE (DRAFT) - SIGNALE PAR QA
+   - Action Recommandee : Reclasser dans la bonne famille GestCaisse (T-Shirts ou Jackets).
+   - Details Caisse     : ASICS Core Short Sleeve Top (Flash Red) • Code AR0000327 • Prix 280 MAD • Taille S
+   - Articles Concerns (1) :
+     • Code: AR0001231 | Taille: S    | Code-barres: 4570158757454  | Prix: 280.0 MAD | Desig: 2011D221 600 S
+
+3. ANOMALIE CAISSE : '2011D239 402'
+   - Diagnostic  : T-Shirt Asics Icon SS Top (manches courtes) classé par erreur dans Famille CAPOTCHA
+   - Statut Site : MASQUE DU SITE (DRAFT) - SIGNALE PAR QA
+   - Action Recommandee : Reclasser dans la bonne famille GestCaisse (T-Shirts ou Jackets).
+   - Details Caisse     : ASICS Icon Short Sleeve Top • Code AR0000328 • Prix 380 MAD • Taille S
+   - Articles Concerns (1) :
+     • Code: AR0001093 | Taille: S    | Code-barres: 4570158679268  | Prix: 380.0 MAD | Desig: 2011D239 402 S
+
+4. ANOMALIE CAISSE : '2011D239 601'
+   - Diagnostic  : T-Shirt Asics Icon SS Top (manches courtes) classé par erreur dans Famille CAPOTCHA
+   - Statut Site : MASQUE DU SITE (DRAFT) - SIGNALE PAR QA
+   - Action Recommandee : Reclasser dans la bonne famille GestCaisse (T-Shirts ou Jackets).
+   - Details Caisse     : ASICS Icon Short Sleeve Top • Code AR0000329 • Prix 300 MAD • Taille M
+   - Articles Concerns (1) :
+     • Code: AR0001092 | Taille: M    | Code-barres: 4570158755795  | Prix: 300.0 MAD | Desig: 2011D239 601 M
+
+5. ANOMALIE CAISSE : '2011D351 800'
+   - Diagnostic  : Veste / Coupe-vent Asics Sport Run Hood Jacket classé par erreur dans Famille CAPOTCHA
+   - Statut Site : MASQUE DU SITE (DRAFT) - SIGNALE PAR QA
+   - Action Recommandee : Reclasser dans la bonne famille GestCaisse (T-Shirts ou Jackets).
+   - Details Caisse     : ASICS Sport Run Hood Jacket (Yamabuki) • Code AR0000331 • Prix 800 MAD • Taille S
+   - Articles Concerns (1) :
+     • Code: AR0001603 | Taille: S    | Code-barres: 4573690081445  | Prix: 800.0 MAD | Desig: 2011D351 800 S
+
+6. ANOMALIE CAISSE : '3028095 001'
+   - Diagnostic  : Claquettes / Sandales de bain UA Locker V classées par erreur dans Famille CAPOTCHA (Taille 39 - 220 MAD)
+   - Statut Site : MASQUE DU SITE (DRAFT) - RETIRE DES HOODIES
+   - Action Recommandee : Reclasser dans Famille Sandales / Claquettes ou Chaussures (Famille 15/16).
+   - Details Caisse     : Article code AR0000356 • Code-barre 197779340717 • Désignation en caisse: 3028095 001 39 • Prix: 220.0 MAD
+   - Articles Concerns (1) :
+     • Code: AR0000356 | Taille: 39   | Code-barres: 197779340717   | Prix: 220.0 MAD | Desig: 3028095 001  39
+
+7. ANOMALIE CAISSE : '6003001-289-SM'
+   - Diagnostic  : Article avec prix nul (0.0 MAD) et sans taille enregistrée
+   - Statut Site : LAISSE EN BROUILLON (DRAFT)
+   - Action Recommandee : Renseigner le prix fournisseur et la taille.
+   - Details Caisse     : Code AR0000636 • Code-barre 197780761242
+   - Articles Concerns (1) :
+     • Code: AR0000636 | Taille: TU   | Code-barres: 197780761242   | Prix: 0.0 MAD | Desig: 6003001-289-SM
+
+8. ANOMALIE CAISSE : 'ADIDAS PROMO 450'
+   - Diagnostic  : Code promotionnel interne sans référence SKU constructeur
+   - Statut Site : LAISSE EN BROUILLON (DRAFT)
+   - Action Recommandee : Remplacer par le code modèle officiel Adidas.
+   - Details Caisse     : Code AR0001457 • Prix 450.0 MAD • Code-barre interne 9992026142601
+   - Articles Concerns (1) :
+     • Code: AR0001457 | Taille: TU   | Code-barres: 9992026142601  | Prix: 450.0 MAD | Desig: ADIDAS PROMO 450
+
+9. ANOMALIE CAISSE : 'CAPOCHA UNDER 1'
+   - Diagnostic  : Lot promotionnel générique Under Armour sans référence modèle constructeur
+   - Statut Site : MASQUE DU SITE (ANOMALIE PROMO)
+   - Action Recommandee : Vérifier l'étiquette originale pour extraire le SKU officiel Under Armour.
+   - Details Caisse     : Article code AR0001707 • Prix 850.0 MAD • Code-barre interne 9992026152515
+   - Articles Concerns (1) :
+     • Code: AR0001707 | Taille: TU   | Code-barres: 9992026152515  | Prix: 850.0 MAD | Desig: CAPOCHA UNDER 1
+
+10. ANOMALIE CAISSE : 'CAPOCHA UNDER 2'
+   - Diagnostic  : Lot promotionnel générique Under Armour sans référence modèle constructeur
+   - Statut Site : MASQUE DU SITE (ANOMALIE PROMO)
+   - Action Recommandee : Vérifier l'étiquette originale pour extraire le SKU officiel Under Armour.
+   - Details Caisse     : Article code AR0001711 • Prix 700.0 MAD • Code-barre interne 9992026161523
+   - Articles Concerns (1) :
+     • Code: AR0001711 | Taille: TU   | Code-barres: 9992026161523  | Prix: 700.0 MAD | Desig: CAPOCHA UNDER 2
+
+11. ANOMALIE CAISSE : 'CAPOCHA UNDER 3'
+   - Diagnostic  : Lot promotionnel générique Under Armour sans référence modèle constructeur
+   - Statut Site : MASQUE DU SITE (ANOMALIE PROMO)
+   - Action Recommandee : Vérifier l'étiquette originale pour extraire le SKU officiel Under Armour.
+   - Details Caisse     : Article code AR0001708 • Prix 650.0 MAD • Code-barre interne 9992026154756
+   - Articles Concerns (1) :
+     • Code: AR0001708 | Taille: TU   | Code-barres: 9992026154756  | Prix: 650.0 MAD | Desig: CAPOCHA UNDER 3
+
+12. ANOMALIE CAISSE : 'CAPOCHA UNDER 4'
+   - Diagnostic  : Lot promotionnel générique Under Armour sans référence modèle constructeur
+   - Statut Site : MASQUE DU SITE (ANOMALIE PROMO)
+   - Action Recommandee : Vérifier l'étiquette originale pour extraire le SKU officiel Under Armour.
+   - Details Caisse     : Article code AR0001709 • Prix 500.0 MAD • Code-barre interne 9992026155707
+   - Articles Concerns (1) :
+     • Code: AR0001709 | Taille: TU   | Code-barres: 9992026155707  | Prix: 500.0 MAD | Desig: CAPOCHA UNDER 4
+
+13. ANOMALIE CAISSE : 'CAPOUCHA TECH PROMO'
+   - Diagnostic  : Code lot promotionnel générique sans référence constructeur
+   - Statut Site : LAISSE EN BROUILLON (DRAFT)
+   - Action Recommandee : Vérifier étiquette originale pour identifier le modèle exact.
+   - Details Caisse     : Code AR0001725 • Prix 650.0 MAD • Code-barre interne 9992026204630
+   - Articles Concerns (1) :
+     • Code: AR0001725 | Taille: TU   | Code-barres: 9992026204630  | Prix: 650.0 MAD | Desig: CAPOUCHA TECH PROMO
+
+14. ANOMALIE CAISSE : 'HM0187-025 S PROMO'
+   - Diagnostic  : Article promotionnel avec prix nul (0.0 MAD) et taille absente
+   - Statut Site : LAISSE EN BROUILLON (DRAFT)
+   - Action Recommandee : Vérifier le prix et la désignation en caisse.
+   - Details Caisse     : Code AR0000073 • Code-barre 197861856133
+   - Articles Concerns (1) :
+     • Code: AR0000073 | Taille: TU   | Code-barres: 197861856133   | Prix: 500.0 MAD | Desig: HM0187-025 S   PROMO
+
+15. ANOMALIE CAISSE : 'JORDAN CAPOCHA 1'
+   - Diagnostic  : Code lot générique Jordan sans code modèle constructeur
+   - Statut Site : MASQUE DU SITE (ANOMALIE PROMO)
+   - Action Recommandee : Vérifier l'étiquette pour retrouver le code style Jordan (ex: DXxxxx-xxx).
+   - Details Caisse     : Article code AR0000552 • Prix 450.0 MAD • Code-barre 195871657108
+   - Articles Concerns (1) :
+     • Code: AR0000552 | Taille: TU   | Code-barres: 195871657108   | Prix: 450.0 MAD | Desig: JORDAN CAPOCHA 1
+
+16. ANOMALIE CAISSE : 'Sensitiv'
+   - Diagnostic  : Produit d'hygiène / cosmétique classé par erreur dans Famille CAPOTCHA
+   - Statut Site : MASQUE DU SITE (DRAFT)
+   - Action Recommandee : Supprimer ou reclasser hors textile.
+   - Details Caisse     : Code AR0001306 • Prix 35.0 MAD • Code-barre 4305615614144
+   - Articles Concerns (1) :
+     • Code: AR0001306 | Taille: TU   | Code-barres: 4305615614144  | Prix: 35.0 MAD | Desig: Sensitiv
+
+17. ANOMALIE CAISSE : 'U1906NJB'
+   - Diagnostic  : Chaussures New Balance 1906U classées par erreur dans Famille CAPOTCHA au lieu de SPERDINA
+   - Statut Site : MASQUE DE LA PAGE HOODIES (Déjà publié dans Sneakers WC #3709)
+   - Action Recommandee : Reclasser dans Famille SPERDINA (Chaussures/Sneakers).
+   - Details Caisse     : Article code AR0000908 • Pointure 42.5 • Prix 1300.0 MAD • Code-barre interne 9992026023949
+   - Articles Concerns (1) :
+     • Code: AR0000908 | Taille: 42.5 | Code-barres: 9992026023949  | Prix: 1300.0 MAD | Desig: U1906NJB 42.5
+
+-----------------------------------------------------------------------
+C. SYNTHESE DE CONFORMITE FINALE :
+-----------------------------------------------------------------------
+TOTAL MODELES PARENTS EN CAISSE : 102
+  • Modeles Publies et Vendables f Site : 85
+  • Modeles f Section Anomalies Caisse  : 17
+  • Modeles Manquants                   : 0
+  ==> TOTAL MODELES VERIFIES            : 102 / 102 (100%)
+
+TOTAL ARTICLES INDIVIDUELS EN CAISSE : 134
+  • Articles en Ligne dans Hoodies      : 117
+  • Articles documentes dans Anomalies : 17
+  • Articles Manquants                  : 0
+  ==> TOTAL ARTICLES VERIFIES           : 134 / 134 (100%)
+
+=======================================================================
+                     FIN DU RAPPORT OFFICIEL                           
+=======================================================================

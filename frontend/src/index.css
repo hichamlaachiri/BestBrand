@@ -28,6 +28,26 @@
   --transition-smooth: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* Light Theme Variables - 70% White + 30% Neutral Grey Balanced Mix */
+[data-theme="light"] {
+  --bg-main: #eaecf0;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-focus: rgba(0, 0, 0, 0.22);
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  
+  /* Minimalist Luxury Light Monochrome */
+  --accent-primary: #0f172a;
+  --accent-primary-hover: #1e293b;
+  --accent-subtle: rgba(0, 0, 0, 0.04);
+  --accent-glow: rgba(0, 0, 0, 0.08);
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -42,6 +62,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  transition: background-color var(--transition-smooth), color var(--transition-smooth);
 }
 
 /* Custom Scrollbar */

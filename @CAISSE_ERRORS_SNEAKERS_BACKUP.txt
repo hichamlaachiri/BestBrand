@@ -1,0 +1,215 @@
+=======================================================================
+          REGISTRE DES ANOMALIES & ERREURS SMART CAISSE A CORRIGER     
+=======================================================================
+Ce fichier regroupe les articles mal classes ou contenant des erreurs 
+dans la base GestCaisse (ex: T-Shirt ou Parfum classe dans Jely/Vestes).
+Utilisez ce rapport pour corriger directement les fiches dans le logiciel Smart Caisse.
+
+-----------------------------------------------------------------------
+ANOMALIES DETECTEES DANS LA FAMILLE 10 ('JELY / GILETS') :
+-----------------------------------------------------------------------
+
+1. Article Code : AR0001818
+   - Reference      : IM1436-010 L
+   - Code-barres    : 9992026235846
+   - Prix Caisse    : 750.00 MAD
+   - Famille Actuelle: JELY (ID 10) ❌ (ERREUR DE CLASSEMENT)
+   - Produit Reel   : Nike Sportswear (NSW) NVS Athletic Short-Sleeve T-Shirt Black/White
+   - Statut Site    : MASQUE DU SITE (Passe en Brouillon, retire de Jackets & Vests)
+   - Action Caisse  : Changer la famille de cet article vers 'TSHRT' (Famille ID 11).
+
+2. Article Code : AR0001566
+   - Reference      : NIKE INDIIGO
+   - Code-barres    : 8414135854414
+   - Prix Caisse    : 60.00 MAD
+   - Famille Actuelle: JELY (ID 10) ❌ (ERREUR DE CLASSEMENT)
+   - Produit Reel   : Nike Indigo Man Eau de Toilette / Deodorant Spray 100ml
+   - Statut Site    : NON PUBLIE (Exclu du catalogue vêtements)
+   - Action Caisse  : Changer la famille de cet article vers 'PARFUM' (Famille ID 14).
+
+3. Article Code : AR0001567
+   - Reference      : PACK HUGO BOSS
+   - Code-barres    : 3616306699366
+   - Prix Caisse    : 750.00 MAD
+   - Famille Actuelle: JELY (ID 10) ❌ (ERREUR DE CLASSEMENT)
+   - Produit Reel   : Coffret Parfum Hugo Boss (The Scent / Boss Bottled Fragrance Pack)
+   - Statut Site    : NON PUBLIE (Exclu du catalogue vêtements)
+   - Action Caisse  : Changer la famille de cet article vers 'PARFUM' (Famille ID 14).
+
+=======================================================================
+
+-----------------------------------------------------------------------
+ANOMALIES DETECTEES DANS LA FAMILLE 4 ('SACK / SACS') :
+-----------------------------------------------------------------------
+
+4. Article Code : AR0000792
+   - Reference      : 2031E192 S
+   - Code-barres    : 4570158303965
+   - Prix Caisse    : 900.00 MAD
+   - Famille Actuelle: SACK (ID 4) ❌ (ERREUR DE CLASSEMENT)
+   - Produit Reel   : Asics LIMO Sweatshirt Fleece / Vêtement (Taille S)
+   - Action Caisse  : Changer la famille de cet article vers 'SWEAT' ou 'KASSADORA'.
+
+5. Article Code : AR0001450
+   - Reference      : GW8747  42
+   - Code-barres    : 4065418631068
+   - Prix Caisse    : 280.00 MAD
+   - Famille Actuelle: SACK (ID 4) ❌ (ERREUR DE CLASSEMENT)
+   - Produit Reel   : Adidas Adilette Shower Slides / Claquettes (Pointure 42)
+   - Action Caisse  : Changer la famille de cet article vers 'CHANCLAS' (Famille ID 13).
+
+6. Article Code : AR0001138
+   - Reference      : 354401125 44.5
+   - Code-barres    : TTYX2CWB00491
+   - Prix Caisse    : 400.00 MAD
+   - Famille Actuelle: SACK (ID 4) ❌ (ERREUR DE CLASSEMENT)
+   - Produit Reel   : Chaussures / Sneakers (Pointure 44.5)
+   - Action Caisse  : Changer la famille de cet article vers 'SPERDINA' (Famille ID 7).
+
+
+-----------------------------------------------------------------------
+ANOMALIES DETECTEES DANS LA FAMILLE 11 ('TSHRT / T-SHIRTS') :
+-----------------------------------------------------------------------
+
+7. Article Code : AR0001086
+   - Reference      : CZ5478-100 42.5
+   - Code-barres    : 194501092067
+   - Prix Caisse    : 350.00 MAD
+   - Famille Actuelle: TSHRT (ID 11) ❌ (ERREUR DE CLASSEMENT)
+   - Produit Reel   : Nike Victori One Shower Slides / Claquettes Sandales (Pointure 42.5)
+   - Statut Site    : NON PUBLIE DANS T-SHIRTS (Isole)
+   - Action Caisse  : Changer la famille de cet article vers 'CHANCLAS' (Famille ID 13).
+
+======================================================================
+ANOMALIES DETECTEES PAR AUDIT IA DANS SPERDINA :
+======================================================================
+
+Article Code : Inconnu / SKU: TT1901CB03301
+   - Reference      : TT1901CB03301
+   - Famille Caisse : SPERDINA (ID 8) ❌ (ERREUR DE CLASSEMENT / CODE INTERNE)
+   - Diagnostic     : Code interne / non indexé (Reebok fake match)
+   - Statut Site    : SUPPRIME DU SITE (Non indexé dans le catalogue public)
+   - Action Caisse  : Supprimer de Sneakers et logger dans @CAISSE_ERRORS.txt
+
+
+Article Code : Inconnu / SKU: 60071983-008
+   - Reference      : 60071983-008
+   - Famille Caisse : SPERDINA (ID 8) ❌ (ERREUR DE CLASSEMENT / CODE INTERNE)
+   - Diagnostic     : Code modèle non indexé (Under Armour fake match)
+   - Statut Site    : SUPPRIME DU SITE (Non indexé dans le catalogue public)
+   - Action Caisse  : Supprimer de Sneakers et logger dans @CAISSE_ERRORS.txt
+
+
+Article Code : Inconnu / SKU: TT120C6B00596
+   - Reference      : TT120C6B00596
+   - Famille Caisse : SPERDINA (ID 8) ❌ (ERREUR DE CLASSEMENT / CODE INTERNE)
+   - Diagnostic     : Code interne / non indexé (Kobe fake match)
+   - Statut Site    : SUPPRIME DU SITE (Non indexé dans le catalogue public)
+   - Action Caisse  : Supprimer de Sneakers et logger dans @CAISSE_ERRORS.txt
+
+
+Article Code : Inconnu / SKU: IH4289-010 S
+   - Reference      : IH4289-010 S
+   - Famille Caisse : SPERDINA (ID 8) ❌ (ERREUR DE CLASSEMENT / CODE INTERNE)
+   - Diagnostic     : Adidas Track Jacket Veste entrée par erreur dans SPERDINA
+   - Statut Site    : SUPPRIME DU SITE (Non indexé dans le catalogue public)
+   - Action Caisse  : Supprimer de Sneakers, transférer vers JACKETS & VESTS
+
+
+======================================================================
+NOUVELLES ANOMALIES DETECTEES PAR AUDIT IA AUTOMATIQUE :
+======================================================================
+
+Article Code : SKU: 2*11D239 1*1 2X3
+   - Reference      : 2*11D239 1*1 2X3
+   - Famille Caisse : T-Shirts ❌ (ERREUR DE CLASSEMENT DETECTEE PAR IA)
+   - Diagnostic     : Identifié comme 'T-Shirts' au lieu de 'T-Shirts'.
+   - Statut Site    : SUPPRIME DU SITE
+   - Action Caisse  : Transférer vers la famille 'T-Shirts' dans GestCaisse.
+
+
+Article Code : SKU: 1390444 AVY 377 LBY
+   - Reference      : 1390444 AVY 377 LBY
+   - Famille Caisse : T-Shirts ❌ (CODE INTERNE / NON INDEXE)
+   - Diagnostic     : Code interne sans fiche produit officielle grand public.
+   - Statut Site    : SUPPRIME DU SITE
+   - Action Caisse  : Re-étiqueter ou créer fiche avec code fournisseur officiel.
+
+
+Article Code : SKU: SIZE
+   - Reference      : SIZE
+   - Famille Caisse : T-Shirts ❌ (ERREUR DE CLASSEMENT DETECTEE PAR IA)
+   - Diagnostic     : Identifié comme 'T-Shirts' au lieu de 'T-Shirts'.
+   - Statut Site    : SUPPRIME DU SITE
+   - Action Caisse  : Transférer vers la famille 'T-Shirts' dans GestCaisse.
+
+
+Article Code : SKU: 302617-106
+   - Reference      : 302617-106
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: ART6005280-001
+   - Reference      : ART6005280-001
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: KL95548F-OOX
+   - Reference      : KL95548F-OOX
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: FT25H 8
+   - Reference      : FT25H 8
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: 3027593001
+   - Reference      : 3027593001
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: 30285657-003
+   - Reference      : 30285657-003
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: 3027876044
+   - Reference      : 3027876044
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: SI25N
+   - Reference      : SI25N
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: 3MF101130106
+   - Reference      : 3MF101130106
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.
+
+Article Code : SKU: 46SMQ0069
+   - Reference      : 46SMQ0069
+   - Famille Caisse : Sneakers ❌ (ANOMALIE DETECTEE)
+   - Diagnostic     : Code non indexé sur le marché.
+   - Statut Site    : SUPPRIME / REFUSE DU SITE (Protection catalogue)
+   - Action Caisse  : Vérifier le code barre ou fournisseur.

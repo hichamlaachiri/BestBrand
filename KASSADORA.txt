@@ -1,0 +1,200 @@
+===========================================================================
+        RAPPORT COMPARATIF OFFICIEL : FAMILLE KASSADORA (JACKETS)        
+===========================================================================
+
+1. STATISTIQUES GENERALES :
+   - Total Articles f Caisse (avec tailles)   : 39 articles
+   - Total Modeles f Caisse (Parents Uniques) : 25 modeles
+   - Famille Smart Caisse                     : ID 9 ('KASSADORA')
+
+---------------------------------------------------------------------------
+2. DETAIL DES MODELES, TAILLES ET STATUS SITE :
+---------------------------------------------------------------------------
+1. Modele Caisse : '1321438'
+   - SKU Normalise  : 1321438
+   - Statut Site    : EN LIGNE (#2896)
+   - Prix Caisse    : 900 MAD
+   - Total Tailles  : 1 article(s) -> [L]
+     * AR0000186 -> Taille: L    | Prix: 900 MAD | Code-barres: 191633220450
+
+2. Modele Caisse : '1321438-015'
+   - SKU Normalise  : 1321438-015
+   - Statut Site    : EN LIGNE (#2896)
+   - Prix Caisse    : 900 MAD
+   - Total Tailles  : 1 article(s) -> [M]
+     * AR0000312 -> Taille: M    | Prix: 900 MAD | Code-barres: 196885060069
+
+3. Modele Caisse : '1321442'
+   - SKU Normalise  : 1321442
+   - Statut Site    : EN LIGNE (#1883)
+   - Prix Caisse    : 800 MAD
+   - Total Tailles  : 1 article(s) -> [S]
+     * AR0000185 -> Taille: S    | Prix: 800 MAD | Code-barres: 191633860861
+
+4. Modele Caisse : '1378503-044'
+   - SKU Normalise  : 1378503-044
+   - Statut Site    : EN LIGNE (#2906)
+   - Prix Caisse    : 1000 MAD
+   - Total Tailles  : 1 article(s) -> [XL]
+     * AR0000376 -> Taille: XL   | Prix: 1000 MAD | Code-barres: 197777614698
+
+5. Modele Caisse : '1389182'
+   - SKU Normalise  : 1389182
+   - Statut Site    : EN LIGNE (#1828)
+   - Prix Caisse    : 1100 MAD
+   - Total Tailles  : 1 article(s) -> [S]
+     * AR0000177 -> Taille: S    | Prix: 1100 MAD | Code-barres: 197778109834
+
+6. Modele Caisse : '167405'
+   - SKU Normalise  : 167405
+   - Statut Site    : EN LIGNE (#2909)
+   - Prix Caisse    : 1100 MAD
+   - Total Tailles  : 1 article(s) -> [M]
+     * AR0000633 -> Taille: M    | Prix: 1100 MAD | Code-barres: 197957270409
+
+7. Modele Caisse : 'CW6157-451'
+   - SKU Normalise  : CW6157-451
+   - Statut Site    : EN LIGNE (#2308)
+   - Prix Caisse    : 600 MAD
+   - Total Tailles  : 1 article(s) -> [S]
+     * AR0000256 -> Taille: S    | Prix: 600 MAD | Code-barres: 194953081183
+
+8. Modele Caisse : 'DX1264-247'
+   - SKU Normalise  : DX1264-247
+   - Statut Site    : EN LIGNE (#2924)
+   - Prix Caisse    : 500 MAD
+   - Total Tailles  : 1 article(s) -> [S]
+     * AR0000760 -> Taille: S    | Prix: 500 MAD | Code-barres: 196147064095
+
+9. Modele Caisse : 'DX2038-410'
+   - SKU Normalise  : DX2038-410
+   - Statut Site    : EN LIGNE (#174)
+   - Prix Caisse    : 1000 - 1100 MAD
+   - Total Tailles  : 2 article(s) -> [M, S]
+     * AR0000062 -> Taille: S    | Prix: 1000 MAD | Code-barres: 196149681672
+     * AR0000081 -> Taille: M    | Prix: 1100 MAD | Code-barres: 196149681689
+
+10. Modele Caisse : 'FB7331-340'
+   - SKU Normalise  : FB7331-340
+   - Statut Site    : EN LIGNE (#332)
+   - Prix Caisse    : 900 MAD
+   - Total Tailles  : 1 article(s) -> [XS]
+     * AR0000759 -> Taille: XS   | Prix: 900 MAD | Code-barres: 196608180517
+
+11. Modele Caisse : 'FB8195-410'
+   - SKU Normalise  : FB8195-410
+   - Statut Site    : EN LIGNE (#1301)
+   - Prix Caisse    : 600 MAD
+   - Total Tailles  : 1 article(s) -> [XS]
+     * AR0000086 -> Taille: XS   | Prix: 600 MAD | Code-barres: 196607422465
+
+12. Modele Caisse : 'FN0251-068'
+   - SKU Normalise  : FN0251-068
+   - Statut Site    : EN LIGNE (#1293)
+   - Prix Caisse    : 1100 MAD
+   - Total Tailles  : 1 article(s) -> [XL]
+     * AR0000084 -> Taille: XL   | Prix: 1100 MAD | Code-barres: 196968092017
+
+13. Modele Caisse : 'HF6825-451'
+   - SKU Normalise  : HF6825-451
+   - Statut Site    : EN LIGNE (#2914)
+   - Prix Caisse    : 1250 MAD
+   - Total Tailles  : 1 article(s) -> [M]
+     * AR0000344 -> Taille: M    | Prix: 1250 MAD | Code-barres: 197599107101
+
+14. Modele Caisse : 'Hv0532-010'
+   - SKU Normalise  : Hv0532-010
+   - Statut Site    : EN LIGNE (#323)
+   - Prix Caisse    : 1200 MAD
+   - Total Tailles  : 2 article(s) -> [L, M]
+     * AR0000732 -> Taille: L    | Prix: 1200 MAD | Code-barres: 198485206748
+     * AR0001862 -> Taille: M    | Prix: 1200 MAD | Code-barres: 198485139756
+
+15. Modele Caisse : 'MC20196'
+   - SKU Normalise  : MC20196
+   - Statut Site    : EN LIGNE (#2928)
+   - Prix Caisse    : 1800 MAD
+   - Total Tailles  : 1 article(s) -> [L]
+     * AR0001606 -> Taille: L    | Prix: 1800 MAD | Code-barres: 27656127977004
+
+16. Modele Caisse : 'MC67975'
+   - SKU Normalise  : MC67975
+   - Statut Site    : EN LIGNE (#1282)
+   - Prix Caisse    : 1100 - 1300 MAD
+   - Total Tailles  : 4 article(s) -> [L, M, S, XL]
+     * AR0000083 -> Taille: L    | Prix: 1100 MAD | Code-barres: 197957270416
+     * AR0000085 -> Taille: XL   | Prix: 1300 MAD | Code-barres: 197957270560
+     * AR0000088 -> Taille: M    | Prix: 1100 MAD | Code-barres: 197957270478
+     * AR0000465 -> Taille: S    | Prix: 1100 MAD | Code-barres: 9992026230133
+
+17. Modele Caisse : 'MC68295'
+   - SKU Normalise  : MC68295
+   - Statut Site    : EN LIGNE (#2918)
+   - Prix Caisse    : 1400 MAD
+   - Total Tailles  : 1 article(s) -> [M]
+     * AR0000654 -> Taille: M    | Prix: 1400 MAD | Code-barres: 197957270058
+
+18. Modele Caisse : 'MMCO00849'
+   - SKU Normalise  : MMCO00849
+   - Statut Site    : EN LIGNE (#1272)
+   - Prix Caisse    : 800 - 900 MAD
+   - Total Tailles  : 3 article(s) -> [L, S, XL]
+     * AR0000079 -> Taille: XL   | Prix: 900 MAD | Code-barres: 8052136487639
+     * AR0000080 -> Taille: S    | Prix: 900 MAD | Code-barres: 8052136449712
+     * AR0000082 -> Taille: L    | Prix: 800 MAD | Code-barres: 8052136487608
+
+19. Modele Caisse : 'MMCO00B39'
+   - SKU Normalise  : MMCO00B39
+   - Statut Site    : EN LIGNE (#1309)
+   - Prix Caisse    : 700 MAD
+   - Total Tailles  : 2 article(s) -> [XL, XXL]
+     * AR0000089 -> Taille: XL   | Prix: 700 MAD | Code-barres: 8052136487387
+     * AR0000090 -> Taille: XXL  | Prix: 700 MAD | Code-barres: 8052136487400
+
+20. Modele Caisse : 'NBJM562-BK'
+   - SKU Normalise  : NBJM562-BK
+   - Statut Site    : NON PUBLIE (0)
+   - Prix Caisse    : 0 MAD
+   - Total Tailles  : 1 article(s) -> [M]
+     * AR0000207 -> Taille: M    | Prix: 0 MAD | Code-barres: 197967695186
+
+21. Modele Caisse : 'NBMJ150-BK'
+   - SKU Normalise  : NBMJ150-BK
+   - Statut Site    : EN LIGNE (#2927)
+   - Prix Caisse    : 1000 MAD
+   - Total Tailles  : 2 article(s) -> [M, XL]
+     * AR0000662 -> Taille: XL   | Prix: 1000 MAD | Code-barres: 9992026011517
+     * AR0000753 -> Taille: M    | Prix: 1000 MAD | Code-barres: 197967695124
+
+22. Modele Caisse : 'NBMJ562-BK'
+   - SKU Normalise  : NBMJ562-BK
+   - Statut Site    : EN LIGNE (#1836)
+   - Prix Caisse    : 900 - 1000 MAD
+   - Total Tailles  : 4 article(s) -> [L, M, S, XS]
+     * AR0000178 -> Taille: XS   | Prix: 1000 MAD | Code-barres: 197967695216
+     * AR0000179 -> Taille: S    | Prix: 1000 MAD | Code-barres: 197967695193
+     * AR0000463 -> Taille: M    | Prix: 900 MAD | Code-barres: 9992026224545
+     * AR0000464 -> Taille: L    | Prix: 1000 MAD | Code-barres: 9992026225605
+
+23. Modele Caisse : 'NBMJ562-NW'
+   - SKU Normalise  : NBMJ562-NW
+   - Statut Site    : EN LIGNE (#2874)
+   - Prix Caisse    : 0 MAD
+   - Total Tailles  : 1 article(s) -> [S]
+     * AR0000087 -> Taille: S    | Prix: 0 MAD | Code-barres: 197967695254
+
+24. Modele Caisse : 'NBMJ562-SR'
+   - SKU Normalise  : NBMJ562-SR
+   - Statut Site    : EN LIGNE (#2908)
+   - Prix Caisse    : 850 MAD
+   - Total Tailles  : 3 article(s) -> [L, M, S]
+     * AR0000091 -> Taille: M    | Prix: 850 MAD | Code-barres: 198689217168
+     * AR0000092 -> Taille: L    | Prix: 850 MAD | Code-barres: 198689217151
+     * AR0000262 -> Taille: S    | Prix: 850 MAD | Code-barres: 198689217175
+
+25. Modele Caisse : 'NBMJ562-SRC'
+   - SKU Normalise  : NBMJ562-SRC
+   - Statut Site    : EN LIGNE (#2908)
+   - Prix Caisse    : 1000 MAD
+   - Total Tailles  : 1 article(s) -> [XL]
+     * AR0000625 -> Taille: XL   | Prix: 1000 MAD | Code-barres: 198689217182

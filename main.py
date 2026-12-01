@@ -36,6 +36,16 @@ def main():
         print_status(sync_agent)
         return
 
+    if "--batch-sync" in sys.argv or "--sync-missing" in sys.argv or "-b" in sys.argv:
+        print("=== 🚀 Batch Image Fetch & AI Catalog Sync Mode ===")
+        count = 200
+        for arg in sys.argv[1:]:
+            if arg.isdigit():
+                count = int(arg)
+                break
+        sync_agent.sync_missing_images_and_catalog(target_count=count)
+        return
+
     if "--sync-ai" in sys.argv or "-ai" in sys.argv:
         print("=== 🤖 Gemini AI Catalog Synchronization Mode ===")
         # Check if user specified a limit
@@ -55,6 +65,11 @@ def main():
     if "--sync-images" in sys.argv or "--sync" in sys.argv or "-s" in sys.argv:
         print("=== 📦 Batch Image Sync Mode ===")
         sync_missing_images()
+        return
+
+    if "--autofiller" in sys.argv or "-af" in sys.argv:
+        from backend.gestcaisse_autofiller import interactive_menu
+        interactive_menu()
         return
 
     # Default Mode: Runs Image Assistant Daemon + Real-Time Sync Agent

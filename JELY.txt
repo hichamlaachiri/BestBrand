@@ -1,0 +1,72 @@
+=======================================================================
+             RAPPORT COMPARATIF OFFICIEL : FAMILLE JELY (VESTS)    
+=======================================================================
+
+1. STATISTIQUES GENERALES :
+   - Total Articles f Caisse                  : 13 articles
+   - Vrais Articles Vests / Gilets Publies    : 10 articles (6 modeles parents) -> 100% EN LIGNE ✅
+   - Catégorie f Site                         : 'JACKETS & VESTS' (ID #29)
+   - Articles Hors-Categorie (Erreurs Caisse) : 3 articles isoles dans @CAISSE_ERRORS.txt (exclus du site)
+   - Modeles Publies f Site                   : 6/6 vrais modeles de gilets
+
+-----------------------------------------------------------------------
+2. DETAIL DES 6 VRAIS MODELES DE GILETS EN LIGNE (JACKETS & VESTS) :
+-----------------------------------------------------------------------
+1. Modele Caisse : 'OF620AVBUQ BLACK'
+   - Marque       : Michael Kors
+   - Titre        : Michael Kors Signature Logo Reversible Puffer Vest - Black
+   - SKU          : OF620AVBUQ-BLK | ID WooCommerce: #2938
+   - Prix Caisse  : 1600.0 MAD | Statut: PUBLISH | Images: 3 HD (2210x2975)
+   - Total Tailles: 3 articles -> [S, M, L]
+     * AR0001576 -> Taille: S | Code-barres: 198912976527
+     * AR0001578 -> Taille: M | Code-barres: 198912976534
+     * AR0001562 -> Taille: L | Code-barres: 198912976541
+
+2. Modele Caisse : 'OF620AVBUQ BLUE'
+   - Marque       : Michael Kors
+   - Titre        : Michael Kors Signature Logo Reversible Puffer Vest - Blue
+   - SKU          : OF620AVBUQ-BLU | ID WooCommerce: #2942
+   - Prix Caisse  : 1600.0 MAD | Statut: PUBLISH | Images: 3 HD
+   - Total Tailles: 1 article -> [M]
+     * AR0001577 -> Taille: M | Code-barres: 198912976749
+
+3. Modele Caisse : 'FV7273-222'
+   - Marque       : Nike / Jordan
+   - Titre        : Jordan Flight Down Gilet Sleeveless Puffer Vest
+   - SKU          : FV7273-222 | ID WooCommerce: #2946
+   - Prix Caisse  : 600.0 MAD | Statut: PUBLISH | Images: 3 HD
+   - Total Tailles: 2 articles -> [S, M]
+     * AR0000440 -> Taille: S | Code-barres: 197601106832
+     * AR0000441 -> Taille: M | Code-barres: 197601065832
+
+4. Modele Caisse : '1385838'
+   - Marque       : Under Armour
+   - Titre        : Under Armour UA Legend Down Men's Puffer Vest
+   - SKU          : 1385838 | ID WooCommerce: #1630
+   - Prix Caisse  : 750 - 800 MAD | Statut: PUBLISH | Images: 3 HD
+   - Total Tailles: 2 articles -> [S (750 MAD), M (800 MAD)]
+     * AR0000142 -> Taille: S | Code-barres: 196886533975
+     * AR0000143 -> Taille: M | Code-barres: 196886533968
+
+5. Modele Caisse : '1380873'
+   - Marque       : Under Armour
+   - Titre        : Under Armour Men's UA Storm Insulated Vest
+   - SKU          : 1380873 | ID WooCommerce: #1622
+   - Prix Caisse  : 700.0 MAD | Statut: PUBLISH | Images: 3 HD Studio
+   - Total Tailles: 1 article -> [M]
+     * AR0000141 -> Taille: M | Code-barres: 196883203079
+
+6. Modele Caisse : 'IM6582-010'
+   - Marque       : Nike
+   - Titre        : Nike Therma-FIT Repel Miler Running Vest
+   - SKU          : IM6582-010 | ID WooCommerce: #2953
+   - Prix Caisse  : 700.0 MAD | Statut: PUBLISH | Images: 3 HD
+   - Total Tailles: 1 article -> [XL]
+     * AR0001813 -> Taille: XL | Code-barres: 198487143522
+
+-----------------------------------------------------------------------
+3. ARTICLES NON VESTS (REGISTRE @CAISSE_ERRORS.txt) :
+-----------------------------------------------------------------------
+- 'IM1436-010 L'  : AR0001818 | Code-barres: 9992026235846 | 750 MAD (T-Shirt Nike -> changer vers Famille 11 TSHRT)
+- 'NIKE INDIIGO'  : AR0001566 | Code-barres: 8414135854414 | 60 MAD (Parfum -> changer vers Famille 14 PARFUM)
+- 'PACK HUGO BOSS': AR0001567 | Code-barres: 3616306699366 | 750 MAD (Coffret Parfum -> changer vers Famille 14 PARFUM)

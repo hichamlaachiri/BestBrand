@@ -3,7 +3,7 @@ import datetime
 from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parent.parent / '.env')
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -11,10 +11,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 GESTCAISSE_ENV = os.getenv("GESTCAISSE_DIR")
 if GESTCAISSE_ENV and (Path(GESTCAISSE_ENV) / "SMARTBASE-2026").exists():
     APP_DIR = Path(GESTCAISSE_ENV)
-elif (BASE_DIR.parent / "SMART gestcaisse" / "SMARTBASE-2026").exists():
-    APP_DIR = BASE_DIR.parent / "SMART gestcaisse"
 elif (Path(r"C:\SMART gestcaisse") / "SMARTBASE-2026").exists():
     APP_DIR = Path(r"C:\SMART gestcaisse")
+elif (BASE_DIR.parent / "SMART gestcaisse" / "SMARTBASE-2026").exists():
+    APP_DIR = BASE_DIR.parent / "SMART gestcaisse"
 elif Path(r"C:\SMART gestcaisse").exists():
     APP_DIR = Path(r"C:\SMART gestcaisse")
 else:
@@ -23,6 +23,7 @@ else:
 DATA_DIR = APP_DIR / "SMARTBASE-2026"
 IMAGES_DIR = APP_DIR / "Images"
 LOG_FILE = BASE_DIR / "@AutomationLog.txt"
+CAISSE_LOG_FILE = BASE_DIR / "@CaisseDetectionLog.txt"
 STATE_FILE = BASE_DIR / ".sync_state.json"
 
 # Ensure image directory exists
@@ -40,11 +41,15 @@ WP_APP_PASSWORD = os.getenv("WP_APP_PASSWORD", "").strip()
 SYNC_INTERVAL_SECONDS = int(os.getenv("SYNC_INTERVAL_SECONDS", "30"))
 ENABLE_AUTO_IMAGE_UPLOAD = os.getenv("ENABLE_AUTO_IMAGE_UPLOAD", "true").lower() in ("true", "1", "yes")
 
-# Serper.dev Image Scraping API Key
-SERPER_API_KEY = os.getenv("SERPER_API_KEY", "403cba5715e01a9c9b102862b0c8eb498d5da3bf")
+# SerpApi / Serper / ScraperAPI Keys (loaded from .env)
+SERPAPI_API_KEY = os.getenv("SERPAPI_API_KEY", "").strip()
+SERPAPI_API_KEY_BACKUP = os.getenv("SERPAPI_API_KEY_BACKUP", "").strip()
+SERPER_API_KEY = os.getenv("SERPER_API_KEY", "").strip()
+SCRAPERAPI_KEY = os.getenv("SCRAPERAPI_KEY", "").strip()
 
 # Google Gemini AI Vision & Metadata API
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+REMOVE_BG_API_KEY = os.getenv("REMOVE_BG_API_KEY", "").strip()
 
 # Performance Tuning (Low-Resource Mode for older POS hardware)
 LOW_RESOURCE_MODE = os.getenv("LOW_RESOURCE_MODE", "true").lower() in ("true", "1", "yes")
@@ -78,3 +83,20 @@ def log(msg: str):
         pass
 
 
+
+def log_caisse(msg: str):
+    """Prints formatted message and appends to @CaisseDetectionLog.txt specifically for Smart Caisse events."""
+    timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    formatted = f"[{timestamp}] {msg}"
+    try:
+        print(formatted)
+    except UnicodeEncodeError:
+        try:
+            print(formatted.encode("ascii", "replace").decode("ascii"))
+        except Exception:
+            pass
+    try:
+        with open(CAISSE_LOG_FILE, "a", encoding="utf-8") as f:
+            f.write(formatted + "\n")
+    except Exception:
+        pass

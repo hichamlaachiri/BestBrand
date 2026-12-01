@@ -1,7 +1,10 @@
-# Virtual Environment
+# Virtual Environment & Node Dependencies
 venv/
 env/
 ENV/
+node_modules/
+frontend/node_modules/
+frontend/dist/
 
 # Python Cache
 __pycache__/
@@ -11,12 +14,38 @@ __pycache__/
 # Environment Variables & Secrets
 .env
 .env.local
+.bestbrand_secrets.php
 
-# Logs and State files
+# Large Binaries, Archives & Raw Video Exports
+*.exe
+*.zip
+*.mov
+*.MOV
+cloudflared.exe
+bestbrand007_hostinger.zip
+
+# Local POS Database Dumps, Local Scraped Image Cache & Snapshots
+NEW BASE/
+SMART gestcaisse/
+Images/
+snapshots/
+*.FIC
+*.fic
+*.ndx
+*.mmo
+
+# Logs, State & Temp Files
 @AutomationLog.txt
+@CaisseDetectionLog.txt
+DERNIER_LIEN_ONLINE.txt
 *.log
 .sync_state.json
 .sync_queue.json
+~$*.xlsx
+output.png
+]
+frontend/public/test_img.html
+frontend/public/caisse_anomalies_remote.json
 
 # Windows Shortcuts & OS files
 *.lnk

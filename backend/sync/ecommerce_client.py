@@ -89,6 +89,34 @@ class WooCommerceBridgeClient:
             log(f"⚠️ Error querying product SKU '{sku}': {e}")
             return None
 
+    def get_all_online_skus(self) -> set[str]:
+        """Fetches all existing product SKUs from WooCommerce to avoid duplicate work."""
+        if not self.is_configured():
+            return set()
+        skus = set()
+        page = 1
+        while True:
+            try:
+                url = f"{self.base_url}/products"
+                res = self.session.get(url, params={"per_page": 100, "page": page, "_fields": "id,sku"}, timeout=15)
+                if res.status_code == 200:
+                    items = res.json()
+                    if not items or not isinstance(items, list):
+                        break
+                    for itm in items:
+                        s = itm.get("sku")
+                        if s:
+                            skus.add(s.strip().upper())
+                    if len(items) < 100:
+                        break
+                    page += 1
+                else:
+                    break
+            except Exception as e:
+                log(f"⚠️ Error fetching online SKUs (page {page}): {e}")
+                break
+        return skus
+
     def upsert_product(self, product_data: dict) -> dict:
         """
         Creates or updates a single product on WooCommerce based on SKU.
@@ -111,7 +139,7 @@ class WooCommerceBridgeClient:
         payload = {
             "name": product_data.get("name") or product_data.get("title") or sku,
             "sku": sku,
-            "status": "publish",
+            "status": product_data.get("status", "publish"),
             "type": "variable" if is_variable else "simple",
             "stock_status": "instock" if product_data.get("in_stock", True) else "outofstock",
         }
